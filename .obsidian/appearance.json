@@ -1,0 +1,12 @@
+{
+  "cssTheme": "Minimal",
+  "accentColor": "",
+  "theme": "obsidian",
+  "enabledCssSnippets": [
+    "extended-colorschemes",
+    "headings"
+  ],
+  "showViewHeader": true,
+  "nativeMenus": false,
+  "showRibbon": true
+}
