@@ -1,0 +1,20 @@
+{
+  "version": 4,
+  "homepages": {
+    "Main Homepage": {
+      "version": 1,
+      "workspaceHome": false,
+      "workspaceHomeValue": "",
+      "hasRibbonIcon": true,
+      "openMode": "replace all",
+      "manualOpenMode": "keep open notes",
+      "view": "Reading view",
+      "autoCreate": false,
+      "pin": false,
+      "commands": [],
+      "kind": "Workspace",
+      "value": "主页"
+    }
+  },
+  "separateMobile": false
+}

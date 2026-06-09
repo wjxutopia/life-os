@@ -2,10 +2,6 @@
   "tabManagerState": {
     "openTabs": [
       {
-        "tabId": "tab-1780772496303-tsu0brs",
-        "conversationId": "conv-1780780121400-w4my51prn"
-      },
-      {
         "tabId": "tab-1780912072550-qcoyedc",
         "conversationId": "conv-1780912183770-yy8r3nmxy"
       },
@@ -14,10 +10,10 @@
         "conversationId": "conv-1780928839475-j8xm1fwp1"
       },
       {
-        "tabId": "tab-1780928930322-93ej8t6",
-        "conversationId": "conv-1780928982103-xrx9k19p3"
+        "tabId": "tab-1781006802938-m8444tm",
+        "conversationId": "conv-1781006847826-cw9lx6wvz"
       }
     ],
-    "activeTabId": "tab-1780928829698-3z4almh"
+    "activeTabId": "tab-1780912072550-qcoyedc"
   }
 }

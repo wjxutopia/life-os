@@ -19,7 +19,7 @@
 
 1. **操作子 vault 前先读取对应的 CLAUDE.md**：操作 `zhishiku/` 前 Read `zhishiku/CLAUDE.md`，操作 `learning/` 前 Read `learning/CLAUDE.md`。子 vault 有各自的角色、禁区和规则，不得违反。
 2. **所有游戏状态单一写入** `dashboard/系统状态.md`。这是唯一数据源。其他页面通过 Dataview 只读引用。
-3. **每次修改文件后 git commit**。commit message 格式：`[YYYY-MM-DD] 操作描述`。这是你的备份和回滚机制。
+3. **不要频繁 commit**。在以下时机统一提交：用户说"提交"/"commit"/"保存"时，或每次复盘结束需要保存游戏状态时。commit message 格式：`[YYYY-MM-DD] 操作描述`。
 4. **不假设持续运行**。你是触发式工具——等用户调用 `/act` `/review` `/status` 才行动。不推送、不提醒、不主动。
 5. **经验值只来自客观事件**：任务勾选、Boss 阶段突破。不来自主观评分。
 6. **人做的决策你只执行不质疑**。人否决你的 MIT 建议不需要理由。
@@ -48,7 +48,7 @@
 5. 生成今日行动台并写入 `journal/daily/YYYY-MM-DD.md`：
    - 主线：建议 1 个 MIT（基于当前最紧急的 Boss 战或学习目标）
    - 支线：Boss 战进度任务 + 待复习概念
-   - 日常：运动 / 阅读 / 复习
+   - 日常：读取 系统状态.habits 列表，按「⚪ [习惯名]」格式生成，默认「⚪ 运动 30 分钟」「⚪ 阅读 30 分钟」
 6. 向用户汇报：今天的 MIT 建议、Combo 状态、进行中的 Boss 战一句话进度
 7. 等待用户确认或调整后写入文件
 

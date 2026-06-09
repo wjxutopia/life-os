@@ -1,0 +1,14 @@
+# 课程仓库（独立 clone，不入主仓库）
+AI工程师/courses/
+
+# 会话/插件运行时数据
+.claudian/
+
+# 媒体附件
+images/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

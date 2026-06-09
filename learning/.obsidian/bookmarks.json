@@ -1,0 +1,50 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "title": "学习仪表盘",
+      "path": "主页.md"
+    },
+    {
+      "type": "file",
+      "title": "复习看板",
+      "path": "复习看板.md"
+    },
+    {
+      "type": "file",
+      "title": "CLAUDE.md",
+      "path": "CLAUDE.md"
+    },
+    {
+      "type": "group",
+      "title": "领域 MOC",
+      "items": [
+        {
+          "type": "file",
+          "title": "网文创作",
+          "path": "网文创作/网文创作 MOC.md"
+        },
+        {
+          "type": "file",
+          "title": "AI工程师",
+          "path": "AI工程师/AI工程师 MOC.md"
+        },
+        {
+          "type": "file",
+          "title": "导演基础",
+          "path": "导演基础/导演基础 MOC.md"
+        },
+        {
+          "type": "file",
+          "title": "分镜技法",
+          "path": "分镜技法/分镜技法 MOC.md"
+        },
+        {
+          "type": "file",
+          "title": "两性社交",
+          "path": "两性社交/两性社交 MOC.md"
+        }
+      ]
+    }
+  ]
+}

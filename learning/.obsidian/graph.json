@@ -1,0 +1,65 @@
+{
+  "collapse-filter": false,
+  "search": "path:\"网文创作/concepts\" OR path:\"AI工程师/concepts\" OR path:\"导演基础/concepts\" OR path:\"分镜技法/concepts\" OR path:\"两性社交/concepts\" OR path:\"AI工程师/lessons\"",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#AI原理 OR tag:#提示工程 OR tag:#Agent工程 OR tag:#模型训练 OR tag:#多模态 OR tag:#AI工具链",
+      "color": {
+        "a": 1,
+        "rgb": 4482175
+      }
+    },
+    {
+      "query": "tag:#叙事基础 OR tag:#叙事技法 OR tag:#故事结构 OR tag:#影像语法 OR tag:#视觉设计 OR tag:#分镜语言",
+      "color": {
+        "a": 1,
+        "rgb": 5617663
+      }
+    },
+    {
+      "query": "tag:#场面调度 OR tag:#镜头运动 OR tag:#连续性规则 OR tag:#表演指导 OR tag:#声音设计",
+      "color": {
+        "a": 1,
+        "rgb": 16747519
+      }
+    },
+    {
+      "query": "tag:#心态建设 OR tag:#沟通技法 OR tag:#心理认知 OR tag:#关系推进 OR tag:#防御识别",
+      "color": {
+        "a": 1,
+        "rgb": 16730185
+      }
+    },
+    {
+      "query": "tag:#人物设计 OR tag:#世界观 OR tag:#爽点设计 OR tag:#章节工程 OR tag:#开篇部署 OR tag:#长篇管理 OR tag:#平台运营",
+      "color": {
+        "a": 1,
+        "rgb": 10338271
+      }
+    },
+    {
+      "query": "tag:#学习方法 OR tag:#实战训练 OR tag:#生产流程",
+      "color": {
+        "a": 1,
+        "rgb": 43775
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": -2,
+  "nodeSizeMultiplier": 1.2,
+  "lineSizeMultiplier": 1.5,
+  "collapse-forces": false,
+  "centerStrength": 0.5,
+  "repelStrength": 12,
+  "linkStrength": 1,
+  "linkDistance": 180,
+  "scale": 1.2339317224333592,
+  "close": true
+}

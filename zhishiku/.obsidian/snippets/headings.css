@@ -1,0 +1,59 @@
+/* 多级标题视觉层次 */
+.HyperMD-header,
+.markdown-reading-view h1,
+.markdown-reading-view h2,
+.markdown-reading-view h3,
+.markdown-reading-view h4,
+.markdown-reading-view h5,
+.markdown-reading-view h6 {
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* H1 - 主标题 */
+.HyperMD-header-1, .markdown-reading-view h1 {
+  font-size: 1.8em;
+  color: var(--h1-color);
+  border-bottom: 2px solid var(--h1-color);
+  padding-bottom: 0.2em;
+  margin-top: 1.5em;
+}
+
+/* H2 - 章节 */
+.HyperMD-header-2, .markdown-reading-view h2 {
+  font-size: 1.45em;
+  color: var(--h2-color);
+  border-bottom: 1px solid var(--divider-color);
+  padding-bottom: 0.15em;
+  margin-top: 1.3em;
+}
+
+/* H3 - 小节 */
+.HyperMD-header-3, .markdown-reading-view h3 {
+  font-size: 1.2em;
+  color: var(--h3-color);
+  margin-top: 1em;
+}
+
+/* H4 - 子项 */
+.HyperMD-header-4, .markdown-reading-view h4 {
+  font-size: 1.05em;
+  color: var(--h4-color);
+  font-style: italic;
+  margin-top: 0.8em;
+}
+
+/* H5 - 细节 */
+.HyperMD-header-5, .markdown-reading-view h5 {
+  font-size: 0.95em;
+  color: var(--h5-color);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* H6 - 注释级 */
+.HyperMD-header-6, .markdown-reading-view h6 {
+  font-size: 0.85em;
+  color: var(--h6-color);
+  font-weight: 500;
+}

@@ -1,0 +1,9 @@
+{
+  "cssTheme": "Minimal",
+  "accentColor": "",
+  "theme": "obsidian",
+  "enabledCssSnippets": [
+    "extended-colorschemes",
+    "headings"
+  ]
+}

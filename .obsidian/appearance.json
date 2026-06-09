@@ -4,7 +4,8 @@
   "theme": "obsidian",
   "enabledCssSnippets": [
     "extended-colorschemes",
-    "headings"
+    "headings",
+    "game-hud"
   ],
   "showViewHeader": true,
   "nativeMenus": false,

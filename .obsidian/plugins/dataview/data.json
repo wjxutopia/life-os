@@ -22,5 +22,9 @@
   "enableInlineDataviewJs": true,
   "prettyRenderInlineFields": true,
   "prettyRenderInlineFieldsWithLinks": true,
-  "dataviewJsKeyword": "dataviewjs"
+  "dataviewJsKeyword": "dataviewjs",
+  "excludedPaths": [
+    ".git/",
+    ".obsidian/"
+  ]
 }

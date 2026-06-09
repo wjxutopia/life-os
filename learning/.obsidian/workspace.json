@@ -1,0 +1,245 @@
+{
+  "main": {
+    "id": "cd7e0ef429ec0f29",
+    "type": "split",
+    "children": [
+      {
+        "id": "64109e417725fb4d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c37d2f836e4f47bd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "主页.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "主页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c8e3f3a30b6b0da8",
+    "type": "split",
+    "children": [
+      {
+        "id": "adcfd9ff5ca45b16",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "192fd901eb59de50",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "8b25889327a6f51d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "712b1aa3f12a148f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f4d882d1df3e1f57",
+    "type": "split",
+    "children": [
+      {
+        "id": "fd2dc02e981fde06",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1994601a8e4dd774",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "AI工程师/concepts/01_AI全景定位.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "01_AI全景定位 的反向链接列表"
+            }
+          },
+          {
+            "id": "853ad6f7eb6e858d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "003b0a4fb86d1d82",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "6afc5e717779fc4e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "4759c9bfb6d297f7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          },
+          {
+            "id": "06882919a53c3add",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {},
+              "icon": "bot",
+              "title": "Claudian"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 828.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "realclaudian:Open Claudian": false,
+      "homepage:Open homepage": false
+    }
+  },
+  "active": "c37d2f836e4f47bd",
+  "lastOpenFiles": [
+    "AI工程师/全栈学习方案.md",
+    "网文创作/roadmap.md",
+    "网文创作/review-schedule.md",
+    "网文创作/网文创作 MOC.md",
+    "网文创作/lessons/01_场景与价值转换.md",
+    "主页.md",
+    "AI工程师/备课.md",
+    "AI工程师/全栈学习方案.md.tmp.10780.862e60fdd915",
+    "AI工程师/全栈学习方案.md.tmp.10780.b00a0d046831",
+    "AI工程师/备课.md.tmp.10780.991ee09a5c7b",
+    "AI工程师/备课.md.tmp.10780.bebd356f35ea",
+    "AI工程师/courses/thorough-pytorch/docs/_sources/第十章/YOLO系列解读/MMYOLO实现/yolov5_description.md.txt",
+    "AI工程师/courses/thorough-pytorch/docs/_sources/第十章/YOLO系列解读/torch实现/README.md.txt",
+    "AI工程师/courses/thorough-pytorch/docs/_sources/第十章/YOLO系列解读/MMYOLO实现/rtmdet_description.md.txt",
+    "AI工程师/courses/thorough-pytorch/docs/_sources/第十章/YOLO系列解读/MMYOLO实现/model_design.md.txt",
+    "AI工程师/courses/thorough-pytorch/docs/_sources/第十章/YOLO系列解读/MMYOLO实现/README.md.txt",
+    "AI工程师/courses/thorough-pytorch/docs/_sources/第十章/YOLO系列解读/torch实现",
+    "AI工程师/courses/thorough-pytorch/source/第十章/YOLO系列解读/MMYOLO实现/resources/mmyolo-logo.png",
+    "AI工程师/courses/thorough-pytorch/source/第十章/YOLO系列解读/MMYOLO实现/resources/qq_group_qrcode.jpg",
+    "AI工程师/courses/thorough-pytorch/source/第十章/YOLO系列解读/MMYOLO实现/resources/zhihu_qrcode.jpg",
+    "AI工程师/courses/thorough-pytorch/source/第十章/YOLO系列解读/MMYOLO实现/rtmdet_description.md",
+    "AI工程师/courses/thorough-pytorch/source/第十章/YOLO系列解读/MMYOLO实现/yolov5_description.md",
+    "AI工程师/courses/thorough-pytorch/source/第十章/YOLO系列解读/MMYOLO实现/README.md",
+    "AI工程师/courses/thorough-pytorch/source/第十章/YOLO系列解读/MMYOLO实现/model_design.md",
+    "AI工程师/courses/thorough-pytorch/source/第十章/YOLO系列解读/torch实现/README.md",
+    "AI工程师/courses/thorough-pytorch/source/第九章/figures/screenshot.png",
+    "AI工程师/courses/thorough-pytorch/source/第九章/figures/node.png",
+    "AI工程师/courses/thorough-pytorch/source/第九章/figures/grapgflow.png",
+    "AI工程师/courses/thorough-pytorch/source/第九章/figures/pipeline.jpg",
+    "AI工程师/courses/thorough-pytorch/source/第九章/figures/frameworks.png",
+    "AI工程师/courses/thorough-pytorch/source/第零章/figures/normalized_confusion_matrix.png",
+    "AI工程师/courses/thorough-pytorch/source/第零章/figures/image-20220812171025719.png",
+    "AI工程师/courses/thorough-pytorch/source/第九章/index.md",
+    "AI工程师/courses/thorough-pytorch/source/第九章/9.1 使用ONNX进行部署并推理.md",
+    "AI工程师/courses/thorough-pytorch/source/第零章/index.md",
+    "AI工程师/courses/thorough-pytorch/source/第零章/0.1 人工智能简史.md",
+    "AI工程师/courses/thorough-pytorch/source/第零章/0.4 Jupyter相关操作.md",
+    "AI工程师/courses/thorough-pytorch/source/第四章/4.4 FashionMNIST图像分类.md",
+    "AI工程师/courses/thorough-pytorch/source/第零章/0.3 常用包的学习.md",
+    "AI工程师/courses/thorough-pytorch/source/第零章/0.2 评价指标.md",
+    "AI工程师/courses/thorough-pytorch/source/第四章/index.md",
+    "AI工程师/courses/thorough-pytorch/source/第四章/4.3 DenseNet.md",
+    "AI工程师/courses/thorough-pytorch/source/第四章/4.2 GoogleNet.md",
+    "AI工程师/courses/thorough-pytorch/source/第五章/index.md",
+    "AI工程师/courses/thorough-pytorch/source/第四章/4.1 ResNet.md",
+    "AI工程师/courses/thorough-pytorch/source/第五章/5.3 PyTorch修改模型.md"
+  ]
+}

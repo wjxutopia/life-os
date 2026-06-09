@@ -1,0 +1,5 @@
+{
+  "folder": "journal/daily",
+  "template": "templates/daily-template.md",
+  "format": "YYYY-MM-DD"
+}
