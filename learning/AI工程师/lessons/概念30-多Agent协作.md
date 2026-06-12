@@ -1,3 +1,7 @@
+---
+aliases:
+  - "多Agent协作"
+---
 # 概念 30 — 多 Agent 协作
 
 **状态**: 初稿 | **可信度**: 🟡 缓存+课程 | **最后更新**: 2026-06-07
@@ -125,4 +129,4 @@ Apache RocketMQ AI 专用消息引擎解决三个 Agent 协作特有问题：
 - Apache RocketMQ AI 消息引擎（2026-06）
 
 ## 关联概念
-- [[多Agent协作]]
+- [[learning/AI工程师/lessons/概念30-多Agent协作.md|多Agent协作]]

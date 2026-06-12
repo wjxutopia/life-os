@@ -1,3 +1,7 @@
+---
+aliases:
+  - "Harness工程"
+---
 # 概念 28 — Harness Engineering（驾驭工程）
 
 **状态**: 初稿 | **可信度**: 🟡 缓存+课程 | **最后更新**: 2026-06-07
@@ -170,4 +174,4 @@ IDLE phase → 每5秒轮询收件箱 → 扫描.tasks/未认领任务
 - 研究缓存 concept-28-harness-engineering.md（13 条，2026-06-07）
 
 ## 关联概念
-- [[Harness工程]]
+- [[learning/AI工程师/lessons/概念28-Harness工程.md|Harness工程]]

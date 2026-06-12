@@ -1,6 +1,6 @@
 # 概念 23 — 模型选择框架 + 模型经济 + Prompt Caching · 研究缓存
 
-**关联概念**: [[concept-22 温度与幻觉]] [[concept-24 MoE]] [[concept-35 Agent经济性]]
+**关联概念**: [[learning/AI工程师/concepts/22_温度与幻觉.md|concept-22 温度与幻觉]] [[learning/AI工程师/concepts/24_MoE混合专家.md|concept-24 MoE]] [[learning/AI工程师/concepts/35_Agent经济性与护栏.md|concept-35 Agent经济性]]
 
 ---
 
@@ -41,7 +41,7 @@
 - **关键发现**: 小米 MiMo-V2.5 系列 API 价格永久下调，最高降幅 99%，现与 DeepSeek V4 Pro 同价。Token 套餐同等价格下可用量增加 5-8 倍，现有用户套餐额度全额重置。降价源于 MiMo 全栈推理优化与服务效率提升，MiMo-V2.5-TTS 限时免费。
 - **可信度**: 🟡 X 转发，但小米官方已发布相关信息可交叉验证
 - **链接**: https://x.com/kimmonismus/status/2059354372643975490
-- **关联**: [[概念24 MoE]]
+- **关联**: [[learning/AI工程师/concepts/24_MoE混合专家.md|概念24 MoE]]
 - **结论**: API 价格战的极端案例——99% 降幅意味着从「靠 API 赚钱」转向「靠规模赚生态」。教学中用于说明模型经济的动态竞争本质。
 
 ### 2026-06-04 — DeepSeek V4 定价分析：Flash 版低于 GPT-5.4 Nano
@@ -50,7 +50,7 @@
 - **关键发现**: DeepSeek V4 Flash 输入/输出 $0.14/$0.28 每百万 token，低于 GPT-5.4 Nano。Pro 版 $1.74/$3.48，性能接近 GPT-5.4。1M 上下文，MoE 架构。关键数据点：Flash Pro 输出成本 6 元人民币/百万 token（限时 2.5 折）。
 - **可信度**: 🟢 Simon Willison 博客，定价数据来自官方 API 页面可核实
 - **链接**: https://simonwillison.net/2026/Apr/24/deepseek-v4
-- **关联**: [[概念24 MoE]]
+- **关联**: [[learning/AI工程师/concepts/24_MoE混合专家.md|概念24 MoE]]
 - **结论**: 开源 vs 闭源定价的标杆数据。教学中用于「成本维度选模型」的量化示例。
 
 ### 2026-06-04 — B200 GPU 现货价格六周暴涨 114%
@@ -59,7 +59,7 @@
 - **关键发现**: B200 现货租赁从 3 月初 $2.31/小时飙升至 $4.95/小时，涨幅 114%。与 GPT-5.5 等前沿模型发布带来的需求冲击紧密相关。B200 与 H200 价差从 $0.28 扩大至 $1.80，不同云厂商报价差距也大幅扩大。
 - **可信度**: 🟡 数据来源 Ornn Compute Price Index，二手分析
 - **链接**: https://www.tomtunguz.com/b200-gpu-pricing-spot-market-model-releases
-- **关联**: [[概念20 训练流水线]]
+- **关联**: [[learning/AI工程师/concepts/20_训练流水线.md|概念20 训练流水线]]
 - **结论**: 算力供需关系的数据化石。教学中说明「模型发布 → GPU 需求冲击 → 现货价格飙升」的传导链。
 
 ### 2026-06-04 — DeepSeek 输入缓存价格降至原价 1/10
@@ -68,7 +68,7 @@
 - **关键发现**: DeepSeek API 全系列输入缓存命中价格降至原价 1/10。同时 Pro 版 7.5 折优惠持续至 2026-05-05。这意味着高频调用场景下实际成本可能比标价低一个数量级。
 - **可信度**: 🟢 官方发布
 - **链接**: https://x.com/deepseek_ai/status/2048440764368347611
-- **关联**: [[概念35 Agent经济性]]
+- **关联**: [[learning/AI工程师/concepts/35_Agent经济性与护栏.md|概念35 Agent经济性]]
 - **结论**: Prompt Caching 经济性的量级证明——缓存命中成本可降到原始输入的 1/10。教学中用于强化「优化缓存命中率是降低 Agent 成本的第一手段」。
 
 ### 2026-06-04 — Opus 4.7 模型成本上涨 12-27%（tokenizer 分析）
@@ -77,7 +77,7 @@
 - **关键发现**: Claude Opus 4.7 实际使用成本增加 12-27%，但短提示反而成本效益更高。原因是 tokenizer 变化导致同等文本产生不同 token 数量——模型升级不总是意味着降价。
 - **可信度**: 🟢 OpenRouter 平台数据，有公开分析文章
 - **链接**: https://openrouter.ai/announcements/opus-47-tokenizer-analysis
-- **关联**: [[概念22 温度与幻觉]]
+- **关联**: [[learning/AI工程师/concepts/22_温度与幻觉.md|概念22 温度与幻觉]]
 - **结论**: 反直觉——新模型不一定更便宜。教学中用于说明「模型升级的成本评估不能只看标价，要看 tokenizer 变化带来的实际消耗」。
 
 ### 2026-06-04 — 广告支持型 AI 的经济可行性
@@ -86,7 +86,7 @@
 - **关键发现**: 4x B200 GPU 集群服务 300 名用户，每小时成本约 $18。内容网络每 3 分钟 1 条广告（CPM $3.12）或搜索广告每 39 分钟 1 条（CPM $38.40）即可覆盖成本。每用户每天仅需约 8 条广告。高强度任务采用混合模式（$10/月订阅 + 广告）。
 - **可信度**: 🟡 VC 分析，理论模型，未经验证
 - **链接**: https://www.tomtunguz.com/ad-supported-ai-works
-- **关联**: [[概念35 Agent经济性]]
+- **关联**: [[learning/AI工程师/concepts/35_Agent经济性与护栏.md|概念35 Agent经济性]]
 - **结论**: 免费 AI 的经济模型——算清楚了「为什么 AI 可以免费」的数。教学中用于讨论 AI 产品的定价模式选择。
 
 ### 2026-06-04 — Hy3 预览版免费期结束：OpenRouter 市场份额 15.4%
@@ -95,7 +95,7 @@
 - **关键发现**: Hy3 预览版免费两周期间，在 OpenRouter 平台达总 token 使用量第一、代码生成第一、工具调用第一，占据 15.4% 市场份额。免费期结束后以有竞争力价格继续提供。
 - **可信度**: 🟢 官方发布 + OpenRouter 平台数据可核实
 - **链接**: https://x.com/TencentHunyuan/status/2053073752431403482
-- **关联**: [[概念24 MoE]]
+- **关联**: [[learning/AI工程师/concepts/24_MoE混合专家.md|概念24 MoE]]
 - **结论**: 「免费试用→市场份额→付费转化」策略的量化案例。教学中用于说明开源模型如何通过免费期快速占领开发者心智。
 
 ### 2026-06-04 — 中国开源模型生态复合增长：季度下载量涨 200%
@@ -104,7 +104,7 @@
 - **关键发现**: 国产开源模型下载量季度环比激增超 200%。开发者基于主流架构二次创新，形成自我强化循环。模型微调工具使用量同比大幅增长，生态参与者通过贡献代码/数据/优化反哺核心模型迭代。
 - **可信度**: 🟡 Interconnects 博客，数据来源未完全披露
 - **链接**: https://www.interconnects.ai/p/how-open-model-ecosystems-compound
-- **关联**: [[概念20 训练流水线]]
+- **关联**: [[learning/AI工程师/concepts/20_训练流水线.md|概念20 训练流水线]]
 - **结论**: 宏观视角——开源模型的增长不是线性的，是复合的。教学中用于说明为什么 2026 年开源模型崛起不是偶然。
 
 ### 2026-06-04 — MiniMax M3 1M token 解码加速 15.6 倍
@@ -113,7 +113,7 @@
 - **关键发现**: 15.6× faster decoding at 1M tokens 🔥 感谢 @FireworksAI_HQ 为 M3 提供推理支持
 - **可信度**: 🟠 + 社媒/X
 - **链接**: https://x.com/MiniMax_AI/status/2062316914618388758
-- **关联**: [[concept-11-context-window]] [[concept-21-inference-mechanism]]
+- **关联**: [[learning/AI工程师/concepts/11_上下文窗口.md|concept-11-context-window]] [[learning/AI工程师/concepts/21_推理机制.md|concept-21-inference-mechanism]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-04 — Grok模型登陆Cloudflare AI Gateway
@@ -122,7 +122,7 @@
 - **关键发现**: 在 @Cloudflare 的 AI Gateway 上尝试 Grok 模型！
 - **可信度**: 🟡 + 官方社媒
 - **链接**: https://x.com/xai/status/2062294202625696081
-- **关联**: [[concept-35-agent-economics]]
+- **关联**: [[learning/AI工程师/concepts/35_Agent经济性与护栏.md|concept-35-agent-economics]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-04 — 微软与OpenAI分道扬镳——如今双方准备正面交锋
@@ -131,7 +131,7 @@
 - **关键发现**: 微软与OpenAI的合作关系已彻底破裂，双方进入正面竞争态势；前DeepMind高管、现任微软AI主管Mustafa Suleyman明确表示，微软现在必须从头证明自己能独立完成所有必需的任务；这标志着两家科技巨头从紧密合作伙伴转变为直接竞争对手
 - **可信度**: 🟡 + 权威科技媒体
 - **链接**: https://www.theverge.com/ai-artificial-intelligence/942242/microsoft-build-ai-agents-openai-competition
-- **关联**: [[concept-36-ai-native-org]]
+- **关联**: [[learning/AI工程师/concepts/36_AI-Native组织.md|concept-36-ai-native-org]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-04 — Sensor Tower：OpenAI 旗下 ChatGPT 月活已破 10 亿，史上最快
@@ -140,7 +140,7 @@
 - **关键发现**: 据市场情报机构 Sensor Tower 估计，OpenAI 旗下 ChatGPT 全球月活跃用户在 2025 年 5 月突破 10 亿，成为达成此里程碑最快的应用，增速超过 Google Maps、TikTok 等；同期，其竞争对手 Anthropic 的 Claude 月活达 5600 万，同比增幅约 640%，增长势头迅猛；数据显示，部分用户已开始在 Claude 与 ChatGPT 间切换使用；在达成用户里程碑之际，Anthropic 已秘密递交 IPO 申请，OpenAI 也计划筹备上市
 - **可信度**: 🟡 + 知名科技媒体
 - **链接**: https://www.ithome.com/0/959/083.htm
-- **关联**: [[concept-03-ai-explosion]]
+- **关联**: [[learning/AI工程师/concepts/03_为什么AI爆发.md|concept-03-ai-explosion]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-04 — 消息称 DeepSeek 首轮融资拟筹集 500 亿元，腾讯、宁德时代等参投
@@ -149,7 +149,7 @@
 - **关键发现**: DeepSeek 计划在首轮融资中从腾讯、宁德时代等投资方处筹集约 500 亿元人民币；融资落地后，其投后估值预计在 3500 亿至 4000 亿元；创始人梁文峰将出资 200 亿元，腾讯和宁德时代分别拟投资 100 亿元和 50 亿元，成为最大外部投资者；DeepSeek 去年凭借 V3 大模型与 R1 推理模型获得广泛认可
 - **可信度**: 🟡 + 知名科技媒体
 - **链接**: https://www.ithome.com/0/959/249.htm
-- **关联**: [[concept-03-ai-explosion]]
+- **关联**: [[learning/AI工程师/concepts/03_为什么AI爆发.md|concept-03-ai-explosion]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-05 — 微软AI负责人：Anthropic模型太贵，正自研更便宜的替代模型
@@ -158,7 +158,7 @@
 - **关键发现**: 微软AI部门负责人表示，Anthropic推出的模型成本过高，公司目前正在内部研发更廉价的替代模型，以降低成本
 - **可信度**: 🟡 + 权威科技媒体
 - **链接**: https://www.bloomberg.com/news/newsletters/2026-06-04/microsoft-says-anthropic-models-are-too-expensive
-- **关联**: [[concept-36-ai-native-org]]
+- **关联**: [[learning/AI工程师/concepts/36_AI-Native组织.md|concept-36-ai-native-org]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-05 — DeepSeek连续四周登顶Token份额榜
@@ -167,7 +167,7 @@
 - **关键发现**: DeepSeek 现已连续四周在我们平台的 token 份额排行榜上位居第一: https://openrouter.ai/rankings
 - **可信度**: 🟠 + 社媒/X
 - **链接**: https://x.com/OpenRouter/status/2062538625225548118
-- **关联**: [[concept-32-reasoning-models]]
+- **关联**: [[learning/AI工程师/concepts/32_推理模型.md|concept-32-reasoning-models]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-05 — OpenRouter 翻遍 11 款 LLM 找最快的决策模型：Claude vs. Grok 领衔
@@ -176,7 +176,7 @@
 - **关键发现**: OpenRouter 用总价 482 美元的推理花费，让 11 款大语言模型在 30 轮实时决策的“大逃杀”挑战中正面竞争；实验结果表明，传统的静态 benchmark 排名无法反映模型在需要即时反应的智能体任务（如自主控制机器人）中的真实表现，Claude 和 Grok 系列模型在决策速度与任务成功率上表现突出，而多项高分模型的实时调度能力未达预期
 - **可信度**: 🟠 + 社媒/X
 - **链接**: https://openrouter.ai/announcements/royale-last-agent-standing
-- **关联**: [[concept-27-agent-loop]] [[concept-32-reasoning-models]]
+- **关联**: [[learning/AI工程师/concepts/27_Agent基础循环.md|concept-27-agent-loop]] [[learning/AI工程师/concepts/32_推理模型.md|concept-32-reasoning-models]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-06 — Arena 发布真实世界 AI 智能体排行榜 Agent Arena
@@ -185,7 +185,7 @@
 - **关键发现**: Arena 推出基于真实用户任务的智能体排行榜，评估模型在代码编写、应用构建、文档分析等工作中的表现，而非孤立基准；排行榜基于30万+任务、200万+工具调用和4000万行代码，综合任务成功、纠正遵从性、错误恢复、用户表扬与抱怨、工具幻觉等信号；前三名：GPT-5.5 High（+10.7%）、Claude Opus 4.7 Thinking（+9.5%）、GPT-5.4 High（+8.9%）
 - **可信度**: 🟠 + 社媒/X
 - **链接**: https://x.com/rohanpaul_ai/status/2063018358795300982
-- **关联**: [[concept-27-agent-loop]] [[concept-29-coding-agent-ecosystem]] [[concept-32-reasoning-models]]
+- **关联**: [[learning/AI工程师/concepts/27_Agent基础循环.md|concept-27-agent-loop]] [[learning/AI工程师/concepts/29_AI编程Agent生态.md|concept-29-coding-agent-ecosystem]] [[learning/AI工程师/concepts/32_推理模型.md|concept-32-reasoning-models]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-07 — M3与Opus代码审计13个bug：$0.07 vs $1.30
@@ -194,7 +194,7 @@
 - **关键发现**: 对 Claude Opus 4.8 和 MiniMax M3 进行相同的代码审计：同一代码库、同一提示词，预先植入 17 个已知 bug；MiniMax M3 以 $0.07 抓到 13 个；最便宜的 Claude 运行同样抓到 13 个，花费 $1.30；MiniMax 表示这一对比非常有趣，绝对值得一读
 - **可信度**: 🟠 + 社媒/X
 - **链接**: https://x.com/MiniMax_AI/status/2063397618034844135
-- **关联**: [[concept-29-coding-agent-ecosystem]]
+- **关联**: [[learning/AI工程师/concepts/29_AI编程Agent生态.md|concept-29-coding-agent-ecosystem]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-07 — 【事实审查补充】OpenRouter 开源/闭源占比纠正
@@ -203,5 +203,5 @@
 - **关键发现**: (1) 开源权重模型稳定占 OpenRouter 平台约 30% token 使用量，非课程原写的 69.1%（69.1% 实为闭源占比或特定时段数据）；(2) agentic/coding 类工作负载中开源+中国模型合计占约 86%；(3) 开源市场领导地位频繁更迭（DeepSeek→MiniMax→Kimi→Qwen→Hy3），头部集中度远低于闭源
 - **可信度**: 🟢 平台实证数据
 - **链接**: https://openrouter.ai/
-- **关联**: [[concept-35]]
+- **关联**: [[learning/AI工程师/concepts/35_Agent经济性与护栏.md|concept-35]]
 - **结论**: 课程已修正：开源 token 占比 69.1%→约 30%，补充了 agentic/coding 负载的细分数据

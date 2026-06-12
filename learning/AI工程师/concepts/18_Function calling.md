@@ -9,7 +9,9 @@ created: 2026-06-07
 tags:
   - Agent工程
 connections:
-  - "[[Agent基础循环]]"
+  - "[[learning/AI工程师/concepts/27_Agent基础循环.md|Agent基础循环]]"
+aliases:
+  - "Function calling"
 ---
 
 # Function calling：让 AI 调用外部工具
@@ -24,4 +26,4 @@ connections:
 [费曼检验中暴露的错误，记录于此]
 
 ## 关联
-- [[Agent基础循环]]
+- [[learning/AI工程师/concepts/27_Agent基础循环.md|Agent基础循环]]

@@ -1,6 +1,6 @@
 # 概念03 -- 为什么 AI 在过去几年突然爆发 · 研究缓存
 
-**关联概念**: [[概念1]] [[概念4]] [[概念5]]
+**关联概念**: [[learning/AI工程师/concepts/01_AI全景定位.md|概念1]] [[learning/AI工程师/concepts/04_神经网络直觉.md|概念4]] [[learning/AI工程师/concepts/05_参数是什么.md|概念5]]
 
 ---
 
@@ -14,7 +14,7 @@
 - **关键发现**: (1) 总参数量压缩至前代约 1/3、激活参数量约 1/2；(2) 仅消耗可比模型约 6% 的预训练成本；(3) Text Arena 全球总排名第 13，中国实验室第一
 - **可信度**: 🟢 官方一手数据
 - **链接**: https://x.com/Baidu_Inc/status/2049682555809788282
-- **关联**: [[概念5]] [[概念20]]
+- **关联**: [[learning/AI工程师/concepts/05_参数是什么.md|概念5]] [[learning/AI工程师/concepts/20_训练流水线.md|概念20]]
 - **结论**: 教学中用这个案例讨论"算法效率提升如何降低训练成本"——从"大力出奇迹"到"巧力出奇迹"，这是算力+算法协同突破的缩影
 
 ### 2026-04-30 -- OpenAI 扩展 Stargate 计算基础设施支撑 AGI 发展
@@ -23,7 +23,7 @@
 - **关键发现**: (1) Stargate 项目增加新数据中心容量；(2) 应对全球持续增长的 AI 算力需求；(3) 为未来 AGI 系统所需的巨大计算资源打硬件基础
 - **可信度**: 🟢 官方一手声明
 - **链接**: https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age
-- **关联**: [[概念1]] [[概念20]]
+- **关联**: [[learning/AI工程师/concepts/01_AI全景定位.md|概念1]] [[learning/AI工程师/concepts/20_训练流水线.md|概念20]]
 - **结论**: 教学中用"Stargate"作为算力推动 AI 爆发的典型案例——类似当年曼哈顿计划的集中资源投入模式
 
 ### 2026-04-27 -- Runway 的 GPU 利用率管理：Kueue 提升 20%+
@@ -32,7 +32,7 @@
 - **关键发现**: (1) 通过 Kueue Kubernetes 准入控制器将 GPU 利用率提升超 20%；(2) 关键工作预留配额 + 共享队列借用闲置容量；(3) 支持多节点训练的拓扑感知调度
 - **可信度**: 🟢 官方工程实践分享
 - **链接**: https://runwayml.com/news/no-idle-gpus-managing-research-compute-at-runway
-- **关联**: [[概念21]]
+- **关联**: [[learning/AI工程师/concepts/21_推理机制.md|概念21]]
 - **结论**: 教学中说明"数据+算力+算法"三角中算力的工程管理维度——不是有 GPU 就行，怎么高效用 GPU 本身就是工程挑战
 
 ---
@@ -51,7 +51,7 @@
 - **关键发现**: 据市场情报机构 Sensor Tower 估计，OpenAI 旗下 ChatGPT 全球月活跃用户在 2025 年 5 月突破 10 亿，成为达成此里程碑最快的应用，增速超过 Google Maps、TikTok 等；同期，其竞争对手 Anthropic 的 Claude 月活达 5600 万，同比增幅约 640%，增长势头迅猛；数据显示，部分用户已开始在 Claude 与 ChatGPT 间切换使用；在达成用户里程碑之际，Anthropic 已秘密递交 IPO 申请，OpenAI 也计划筹备上市
 - **可信度**: 🟡 + 知名科技媒体
 - **链接**: https://www.ithome.com/0/959/083.htm
-- **关联**: [[concept-23-model-economics]]
+- **关联**: [[learning/AI工程师/concepts/23_模型经济.md|concept-23-model-economics]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-04 — 消息称 DeepSeek 首轮融资拟筹集 500 亿元，腾讯、宁德时代等参投
@@ -60,7 +60,7 @@
 - **关键发现**: DeepSeek 计划在首轮融资中从腾讯、宁德时代等投资方处筹集约 500 亿元人民币；融资落地后，其投后估值预计在 3500 亿至 4000 亿元；创始人梁文峰将出资 200 亿元，腾讯和宁德时代分别拟投资 100 亿元和 50 亿元，成为最大外部投资者；DeepSeek 去年凭借 V3 大模型与 R1 推理模型获得广泛认可
 - **可信度**: 🟡 + 知名科技媒体
 - **链接**: https://www.ithome.com/0/959/249.htm
-- **关联**: [[concept-23-model-economics]]
+- **关联**: [[learning/AI工程师/concepts/23_模型经济.md|concept-23-model-economics]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-04 — Suno完成4亿美元D轮融资
@@ -101,7 +101,7 @@
 - **关键发现**: OpenAI刚刚写道：“我们也看到了当今系统中递归自我改进（RSI）的早期迹象：AI开发本身正被AI加速；我们预计这将加剧开发者与国家之间的竞争压力，并带来现有机构无法应对的治理挑战；随着RSI的出现，社会将需要找到塑造AI发展轨迹的方法，确保其服务于人类利益；” 气氛变了，有事正在发生
 - **可信度**: 🟠 + 社媒/X
 - **链接**: https://x.com/kimmonismus/status/2062517474277675102
-- **关联**: [[concept-01-ai-ml-dl-llm]]
+- **关联**: [[learning/AI工程师/concepts/01_AI全景定位.md|concept-01-ai-ml-dl-llm]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-06 — Apollo 敲定 350 亿美元债务融资，为 Anthropic 采购 AI 芯片
@@ -139,5 +139,5 @@
 - **关键发现**: (1) GPT-3 纯计算 $4.6M-$12M，非"数亿美元"；(2) BERT-large: 16 块 Cloud TPU v3 训练 4 天，非 64 块；论文 2018.10，非 2019；(3) AlexNet 精确: Top-5 error 15.3%、第二名 26.2%、2×GTX 580 3GB、60M 参数、5 卷积+3 全连接、作者 Krizhevsky/Sutskever/Hinton
 - **可信度**: 🟢 原始论文 + 权威研究机构
 - **链接**: https://arxiv.org/abs/1810.04805, https://epochai.org
-- **关联**: [[概念5]] [[概念20]]
+- **关联**: [[learning/AI工程师/concepts/05_参数是什么.md|概念5]] [[learning/AI工程师/concepts/20_训练流水线.md|概念20]]
 - **结论**: 课程已修正三处: LLaMA-13B 1.4T→1.0T、BERT 年份+TPU数、GPT-3 成本"数亿美元"→"约1200万美元"

@@ -1,3 +1,7 @@
+---
+aliases:
+  - "Agent-Skills"
+---
 # 概念 34 — Agent Skills 编写与管理
 
 **状态**: 初稿 | **可信度**: 🟡 缓存+课程 | **最后更新**: 2026-06-07
@@ -156,4 +160,4 @@ Skills 从一个"写提示词"的任务变成了一个"训练工程"的学科。
 - Wang et al., "Voyager" (TMLR 2024, arXiv:2305.16291)
 
 ## 关联概念
-- [[Agent-Skills]]
+- [[learning/AI工程师/lessons/概念34-Agent-Skills.md|Agent-Skills]]

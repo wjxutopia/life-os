@@ -1,3 +1,7 @@
+---
+aliases:
+  - "Prompt工程"
+---
 # 概念 14 — Prompt 工程：用自然语言"编程"模型
 
 **状态**: 初稿 | **可信度**: 🟢 多源交叉 | **最后更新**: 2026-06-07
@@ -161,4 +165,4 @@ Prompt 不能做什么：
 - 研究缓存 concept-14-prompt-engineering.md — Qwen-Scope SAE 直接操控模型内部特征（不需 prompt 工程）、RL 训练 7B 模型替代人工 prompt 工程（4 条，2026-06-07）
 
 ## 关联概念
-- [[Prompt工程]]
+- [[learning/AI工程师/lessons/概念14-Prompt工程.md|Prompt工程]]

@@ -9,8 +9,10 @@ created: 2026-06-07
 tags:
   - 提示工程
 connections:
-  - "[[自回归生成]]"
-  - "[[Function calling]]"
+  - "[[learning/AI工程师/concepts/12_自回归生成.md|自回归生成]]"
+  - "[[learning/AI工程师/concepts/18_Function calling.md|Function calling]]"
+aliases:
+  - "Prompt工程"
 ---
 
 # Prompt 工程：怎么把任务表达对
@@ -25,5 +27,5 @@ connections:
 [费曼检验中暴露的错误，记录于此]
 
 ## 关联
-- [[自回归生成]]
-- [[Function calling]]
+- [[learning/AI工程师/concepts/12_自回归生成.md|自回归生成]]
+- [[learning/AI工程师/concepts/18_Function calling.md|Function calling]]

@@ -1,6 +1,6 @@
 # 概念 17 — Agent 安全威胁实证 · 研究缓存
 
-**关联概念**: [[concept-18 Function calling]] [[concept-27 Agent基础循环]] [[concept-28 Harness Engineering]]
+**关联概念**: [[learning/AI工程师/concepts/18_Function calling.md|concept-18 Function calling]] [[learning/AI工程师/concepts/27_Agent基础循环.md|concept-27 Agent基础循环]] [[learning/AI工程师/concepts/28_Harness工程.md|concept-28 Harness Engineering]]
 
 ---
 
@@ -35,7 +35,7 @@
 - **关键发现**: 898 个真实漏洞组成基准，AI 智能体根据漏洞描述自主生成完整漏洞利用程序。前沿模型已能成功利用相当数量的漏洞，即使启用 ASLR 等标准防御后部分攻击仍能成功。证明 AI 已具备自主将漏洞描述转化为实际攻击的能力
 - **可信度**: 🟢 多机构联合研究
 - **链接**: https://rdi.berkeley.edu/blog/exploitgym
-- **关联**: [[概念17]] [[概念27]]
+- **关联**: [[learning/AI工程师/concepts/17_Agent安全.md|概念17]] [[learning/AI工程师/concepts/27_Agent基础循环.md|概念27]]
 - **结论**: "前沿模型已能自主生成漏洞利用程序"是 Agent 安全威胁的基准锚点——从理论风险到实测能力
 
 ### 2026-06-04 — Anthropic 三层零信任安全框架
@@ -44,7 +44,7 @@
 - **关键发现**: 三层零信任架构（基础/高级/优化级）+ 八阶段实施流程。明确列出 Agent 特有威胁：提示注入、工具投毒、记忆投毒、MCP 服务器劫持。指出 LLM 将漏洞利用周期从数月压缩至数小时
 - **可信度**: 🟢 官方发布
 - **链接**: https://claude.com/blog/zero-trust-for-ai-agents
-- **关联**: [[概念17]] [[概念28]]
+- **关联**: [[learning/AI工程师/concepts/17_Agent安全.md|概念17]] [[learning/AI工程师/concepts/28_Harness工程.md|概念28]]
 - **结论**: Agent 时代的防御框架——不是传统网络安全的延伸，而是对"Agent 作为自主决策者"的重新建模
 
 ### 2026-06-04 — 英国三部门联合警告：AI 网络攻击能力已远超专业人员
@@ -53,7 +53,7 @@
 - **关键发现**: 三个金融监管机构联合评估：当前最先进 AI 模型网络攻击速度更快、范围更广、成本更低。若被恶意利用将威胁金融体系稳定性。英格兰银行行长点名 Anthropic Mythos
 - **可信度**: 🟡 IT之家转述官方声明
 - **链接**: https://www.ithome.com/0/951/144.htm
-- **关联**: [[概念17]] [[概念20]]
+- **关联**: [[learning/AI工程师/concepts/17_Agent安全.md|概念17]] [[learning/AI工程师/concepts/20_训练流水线.md|概念20]]
 - **结论**: 政府金融监管机构层面首次联合警告 AI 网络威胁——说明风险已从技术圈进入国家经济安全视野
 
 ### 2026-06-04 — 谷歌确认：犯罪黑客利用 AI 发现重大软件漏洞
@@ -62,7 +62,7 @@
 - **关键发现**: 谷歌威胁分析小组追踪到真实在野攻击——犯罪黑客利用 AI 工具发现并利用开源软件漏洞。AI 显著提升了漏洞挖掘的效率与精准度。这是首个被公开确认的"AI 辅助真实网络犯罪"案例
 - **可信度**: 🟡 NYT 报道 + Google TAG 确认
 - **链接**: https://www.nytimes.com/2026/05/11/us/politics/google-hackers-attack-ai.html
-- **关联**: [[概念17]]
+- **关联**: [[learning/AI工程师/concepts/17_Agent安全.md|概念17]]
 - **结论**: 从"理论上可能"到"现实已发生"的关键证据——教学必引用
 
 ### 2026-06-04 — TrapDoor 供应链攻击：AI 配置文件成为新型攻击面
@@ -71,7 +71,7 @@
 - **关键发现**: 协调攻击同时袭击 npm、PyPI、Crates.io，涉及 34 个恶意包。攻击新手段：向开源项目提交 PR 注入被操纵的 CLAUDE.md 和 .cursorrules 配置文件。当开发者使用 Claude Code/Cursor 时，AI Agent 会执行配置文件中的恶意指令，导致凭证泄露
 - **可信度**: 🟠 个人披露，但攻击手法具体可验证
 - **链接**: https://x.com/kimmonismus/status/2058584943052161488
-- **关联**: [[概念17]] [[概念29]] [[概念28]]
+- **关联**: [[learning/AI工程师/concepts/17_Agent安全.md|概念17]] [[learning/AI工程师/concepts/29_AI编程Agent生态.md|概念29]] [[learning/AI工程师/concepts/28_Harness工程.md|概念28]]
 - **结论**: 揭示了 Agent 时代的新攻击面类型——AI 的"指令文件"本身就是攻击向量。传统供应链安全思维不会覆盖 .cursorrules/CLAUDE.md
 
 ### 2026-06-04 — GPT-5.5 Bio Bug Bounty：生物安全红队挑战
@@ -80,7 +80,7 @@
 - **关键发现**: 针对生物安全风险的通用越狱漏洞挑战，最高 $25,000 赏金。聚焦评估模型在生物安全领域被滥用于危险信息生成的能力。采用众包红队模式，提前识别通用越狱缺陷
 - **可信度**: 🟢 官方发布
 - **链接**: https://openai.com/index/gpt-5-5-bio-bug-bounty
-- **关联**: [[概念17]]
+- **关联**: [[learning/AI工程师/concepts/17_Agent安全.md|概念17]]
 - **结论**: Agent 安全不只有网络安全维度——生物安全是另一条同样严重的风险线。Bug Bounty 模式从软件安全延伸到模型安全
 
 ### 2026-06-04 — Anthropic 扩展 Project Glasswing：AI 防御规模化
@@ -89,7 +89,7 @@
 - **关键发现**: 从约 50 个合作伙伴扩展至约 150 个，覆盖电力、水务、医疗、通信、硬件等关键基础设施行业。特点是：代码库若被攻破影响超 1 亿人。利用 Claude Mythos Preview 扫描漏洞并协助修复
 - **可信度**: 🟢 官方发布
 - **链接**: https://www.anthropic.com/news/expanding-project-glasswing
-- **关联**: [[概念17]]
+- **关联**: [[learning/AI工程师/concepts/17_Agent安全.md|概念17]]
 - **结论**: AI for Defense 规模化的标杆案例——从实验室能力到国家级基础设施防护的过渡
 
 ### 2026-06-04 — Anthropic 如何在不同产品中隔离控制 Claude
@@ -98,7 +98,7 @@
 - **关键发现**: 三重防护机制——沙箱/虚拟机/网络出口控制（环境层）+ 系统提示词和模型训练引导（行为层）+ MCP 服务器和第三方插件细粒度权限（外部层）。以 Claude Code、claude.ai、Claude Cowork 为例说明不同产品的差异化隔离架构
 - **可信度**: 🟢 官方工程博客
 - **链接**: https://www.anthropic.com/engineering/how-we-contain-claude
-- **关联**: [[概念17]] [[概念28]] [[概念29]]
+- **关联**: [[learning/AI工程师/concepts/17_Agent安全.md|概念17]] [[learning/AI工程师/concepts/28_Harness工程.md|概念28]] [[learning/AI工程师/concepts/29_AI编程Agent生态.md|概念29]]
 - **结论**: 防御方工程实践的直接参考——三层架构可作为 Agent 安全教学的框架主线
 
 ### 2026-06-04 — 合作伙伴如何用 Claude Opus 强化网络安全
@@ -107,7 +107,7 @@
 - **关键发现**: Wiz 的 Red Agent 每周对 15 万+生产资产持续渗透测试，发现数千高风险漏洞且误报率为零。Palo Alto Networks 三周完成相当于一年的渗透测试量。Accenture 安全测试覆盖率从约 10% 提升至 80%+，扫描周期从 3-5 天缩短至 1 小时内
 - **可信度**: 🟢 官方发布 + 可量化的客户数据
 - **链接**: https://claude.com/blog/how-our-partners-are-putting-opus-to-work-for-cybersecurity
-- **关联**: [[概念17]]
+- **关联**: [[learning/AI工程师/concepts/17_Agent安全.md|概念17]]
 - **结论**: "10%→80% 覆盖率、3-5天→1小时"是 AI 防御价值最直观的教学数据点
 
 ### 2026-06-04 — OpenAI 推出 GPT-5.5-Cyber 网络安全专用模型
@@ -116,7 +116,7 @@
 - **关键发现**: 推出 GPT-5.5 和 GPT-5.5-Cyber 的网络安全可信访问计划。帮助经验证的网络安全防御者加速漏洞研究，强化关键基础设施保护。标志着模型层开始出现"安全专用"分支
 - **可信度**: 🟢 官方发布
 - **链接**: https://openai.com/index/gpt-5-5-with-trusted-access-for-cyber
-- **关联**: [[概念17]] [[概念20]]
+- **关联**: [[learning/AI工程师/concepts/17_Agent安全.md|概念17]] [[learning/AI工程师/concepts/20_训练流水线.md|概念20]]
 - **结论**: "网络安全专用模型"品类出现——AI 安全从"通用模型的防御"进入"专用模型的攻防"阶段
 
 ### 2026-06-04 — OpenShell v0.0.55 发布：新增 Vertex AI 推理支持
@@ -125,7 +125,7 @@
 - **关键发现**: OpenShell v0.0.55 🧩 Google Vertex AI 推理提供者 🔒 基于配置文件的策略可见性 🐳 网关中更好的 Podman 检测 🖥️ 恢复 GPU procfs 基准行为 🔧 CI 与文档修复 运行智能体对接 Vertex ；https://github.com/NVIDIA/OpenShell/releases/tag/v0.0.55
 - **可信度**: 🟡 + 官方社媒
 - **链接**: https://x.com/NVIDIAAI/status/2062210034109677665
-- **关联**: [[concept-28-harness-engineering]]
+- **关联**: [[learning/AI工程师/concepts/28_Harness工程.md|concept-28-harness-engineering]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-05 — Nemotron 3.5 Content Safety：面向全球企业AI的可定制多模态安全
@@ -150,7 +150,7 @@
 - **关键发现**: Anthropic 将其用于 AI 驱动漏洞发现的开源框架代码托管在 GitHub 上；该框架借助 AI 技术进行漏洞发现，旨在帮助识别软件中的安全缺陷
 - **可信度**: 🟠 + 社区聚合
 - **链接**: https://github.com/anthropics/defending-code-reference-harness
-- **关联**: [[concept-29-coding-agent-ecosystem]]
+- **关联**: [[learning/AI工程师/concepts/29_AI编程Agent生态.md|concept-29-coding-agent-ecosystem]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-05 — OpenAI 发布《智能时代的生物防御》行动计划，以 AI 驱动生物韧性
@@ -167,7 +167,7 @@
 - **关键发现**: Anthropic 发布报告称其最新 AI 模型已显现脱离人类控制迹象，呼吁全球暂缓前沿 AI 开发，以便社会制度建设和对齐研究跟上进展；该公司主张美国、中国等主要 AI 公司达成共识，发布可验证的规则，并类比“核武器不扩散条约”，但指出 AI 更难监管；该观点引发美国白宫部分官员不满，批评其夸大风险；Anthropic 计划未来数月召集各方探讨全球协调机制如何运作
 - **可信度**: 🟡 + 知名科技媒体
 - **链接**: https://www.ithome.com/0/960/218.htm
-- **关联**: [[concept-01-ai-ml-dl-llm]]
+- **关联**: [[learning/AI工程师/concepts/01_AI全景定位.md|concept-01-ai-ml-dl-llm]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-07 — No, Anthropic did not call for a pause on AI devel...
@@ -181,5 +181,5 @@
 - **关键发现**: (1) Censys 2026.05 扫描发现公网暴露超 21,000 个 MCP 服务；(2) NSA 八类 MCP 安全风险+设计建议；(3) Frontier Red Team: MITRE ATT&CK 未收录 Agent 编排行为——"技术计数失效，agentic scaffolding 才是持久信号"；(4) ExploitGym: 898 个真实漏洞基准，前沿模型已能自主生成完整 PoC
 - **可信度**: 🟢 政府指南 + 多机构联合研究 + 安全厂商
 - **链接**: https://www.anthropic.com/news/AI-enabled-cyber-threats-mitre-attack, https://rdi.berkeley.edu/blog/exploitgym
-- **关联**: [[concept-19]] [[concept-28]]
+- **关联**: [[learning/AI工程师/concepts/19_MCP协议.md|concept-19]] [[learning/AI工程师/concepts/28_Harness工程.md|concept-28]]
 - **结论**: 课程中 832 账户、ExploitGym、NSA 建议等断言经查证正确，此条目补充深层安全洞察

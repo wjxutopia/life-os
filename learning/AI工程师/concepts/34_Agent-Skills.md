@@ -9,7 +9,9 @@ created: 2026-06-07
 tags:
   - Agent工程
 connections:
-  - "[[Harness工程]]"
+  - "[[learning/AI工程师/concepts/28_Harness工程.md|Harness工程]]"
+aliases:
+  - "Agent-Skills"
 ---
 
 # Agent Skills 编写与管理
@@ -24,4 +26,4 @@ connections:
 [费曼检验中暴露的错误，记录于此]
 
 ## 关联
-- [[Harness工程]]
+- [[learning/AI工程师/concepts/28_Harness工程.md|Harness工程]]

@@ -1,3 +1,7 @@
+---
+aliases:
+  - "Context工程"
+---
 # 概念 15 — Context 工程：管理模型"看到什么"
 
 **状态**: 初稿 | **可信度**: 🟢 多源交叉 | **最后更新**: 2026-06-07
@@ -177,4 +181,4 @@ Context Engineering 这个词最早由提示工程师 Riley Goodside 在 2023 �
 - 研究缓存 concept-15-context-engineering.md — Forge 高效上下文管理将 8B 模型任务完成率从 53% 推至 99%、Amp Neo 自动上下文压缩（6 条，2026-06-07）
 
 ## 关联概念
-- [[Context工程]]
+- [[learning/AI工程师/lessons/概念15-Context工程.md|Context工程]]

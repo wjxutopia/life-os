@@ -66,11 +66,11 @@ SORT file.name ASC
 
 ## 跨领域关联
 
-- [[提示词格式]] ⇔ AI工程师 [[Prompt工程]]（结构化输出在分镜领域的具体应用）
-- [[漫剧独有元素]] ⇔ 导演基础 [[从镜头到画格]]（操作层 vs 理论层）
-- [[视觉引导]] ⇔ 导演基础 [[基本构图原则]]（板面落地 vs 通用原则）
-- [[连续性标记]] ⇔ 导演基础 [[180度规则]]（标记符号 vs 原理）
-- [[seed控制]] ⇔ AI工程师 [[Agent基础循环]]（AI 生成一致性的工程挑战）
+- [[learning/分镜技法/concepts/13_提示词格式.md|提示词格式]] ⇔ AI工程师 [[learning/AI工程师/concepts/14_Prompt工程.md|Prompt工程]]（结构化输出在分镜领域的具体应用）
+- [[learning/分镜技法/concepts/17_漫剧独有元素.md|漫剧独有元素]] ⇔ 导演基础 [[learning/导演基础/concepts/04_从镜头到画格.md|从镜头到画格]]（操作层 vs 理论层）
+- [[learning/分镜技法/concepts/09_视觉引导.md|视觉引导]] ⇔ 导演基础 [[learning/导演基础/concepts/03_基本构图原则.md|基本构图原则]]（板面落地 vs 通用原则）
+- [[learning/分镜技法/concepts/07_连续性标记.md|连续性标记]] ⇔ 导演基础 [[learning/导演基础/concepts/13_180度规则.md|180度规则]]（标记符号 vs 原理）
+- [[learning/分镜技法/concepts/15_seed控制.md|seed控制]] ⇔ AI工程师 [[learning/AI工程师/concepts/27_Agent基础循环.md|Agent基础循环]]（AI 生成一致性的工程挑战）
 
 ## 课件
 
@@ -82,4 +82,4 @@ SORT file.name ASC
 
 ## 复习日程
 
-见 [[../复习看板|复习看板]]
+见 [[../主页|主页]]

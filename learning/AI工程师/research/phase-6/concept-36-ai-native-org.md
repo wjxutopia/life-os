@@ -1,6 +1,6 @@
 # 概念 36 — AI-Native 工程组织与流程 · 研究缓存
 
-**关联概念**: [[concept-28 Harness Engineering]] [[concept-29 AI编程Agent]] [[concept-35 Agent经济性]]
+**关联概念**: [[learning/AI工程师/concepts/28_Harness工程.md|concept-28 Harness Engineering]] [[learning/AI工程师/concepts/29_AI编程Agent生态.md|concept-29 AI编程Agent]] [[learning/AI工程师/concepts/35_Agent经济性与护栏.md|concept-35 Agent经济性]]
 
 ---
 
@@ -40,7 +40,7 @@
 - **关键发现**: Meta 为 WhatsApp Business 打造的 AI 智能体面向全球商家开放，将按照模型 token 使用量向企业收费
 - **可信度**: 🟡 + 权威科技媒体
 - **链接**: https://techcrunch.com/2026/06/03/metas-ai-agent-for-whatsapp-business-is-now-available-globally
-- **关联**: [[concept-35-agent-economics]]
+- **关联**: [[learning/AI工程师/concepts/35_Agent经济性与护栏.md|concept-35-agent-economics]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-04 — 黄仁勋与纳德拉共议智能体AI时代
@@ -57,7 +57,7 @@
 - **关键发现**: 微软与OpenAI的合作关系已彻底破裂，双方进入正面竞争态势；前DeepMind高管、现任微软AI主管Mustafa Suleyman明确表示，微软现在必须从头证明自己能独立完成所有必需的任务；这标志着两家科技巨头从紧密合作伙伴转变为直接竞争对手
 - **可信度**: 🟡 + 权威科技媒体
 - **链接**: https://www.theverge.com/ai-artificial-intelligence/942242/microsoft-build-ai-agents-openai-competition
-- **关联**: [[concept-23-model-economics]]
+- **关联**: [[learning/AI工程师/concepts/23_模型经济.md|concept-23-model-economics]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-04 — Satya Nadella 谈微软 Build 大会主旨演讲
@@ -66,7 +66,7 @@
 - **关键发现**: 与我们共同构建前沿智能生态系统；今早我在 Microsoft Build 上的主旨演讲亮点
 - **可信度**: 🟠 + 社媒/X
 - **链接**: https://x.com/satyanadella/status/2062022060176801826
-- **关联**: [[concept-29-coding-agent-ecosystem]]
+- **关联**: [[learning/AI工程师/concepts/29_AI编程Agent生态.md|concept-29-coding-agent-ecosystem]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-04 — 宏利香港与阿里云达成AI战略合作
@@ -91,7 +91,7 @@
 - **关键发现**: 优步将 AI 工具每月使用上限定为 1500 美元，这一做法为行业 AI 工具定价提供了有价值的参考信号
 - **可信度**: 🟠 + 社区聚合
 - **链接**: https://simonwillison.net/2026/Jun/3/uber-caps-usage
-- **关联**: [[concept-35-agent-economics]]
+- **关联**: [[learning/AI工程师/concepts/35_Agent经济性与护栏.md|concept-35-agent-economics]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-05 — 微软AI负责人：Anthropic模型太贵，正自研更便宜的替代模型
@@ -100,7 +100,7 @@
 - **关键发现**: 微软AI部门负责人表示，Anthropic推出的模型成本过高，公司目前正在内部研发更廉价的替代模型，以降低成本
 - **可信度**: 🟡 + 权威科技媒体
 - **链接**: https://www.bloomberg.com/news/newsletters/2026-06-04/microsoft-says-anthropic-models-are-too-expensive
-- **关联**: [[concept-23-model-economics]]
+- **关联**: [[learning/AI工程师/concepts/23_模型经济.md|concept-23-model-economics]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-05 — 共存与协同智能的终结
@@ -109,7 +109,7 @@
 - **关键发现**: Ethan Mollick 在 One Useful Thing 博客中，以“共存与协同智能的终结”为题，并附带介绍了如何向 AI 推销一本书
 - **可信度**: 🟡 + 知名学者博客
 - **链接**: https://www.oneusefulthing.org/p/co-existence-and-the-end-of-co-intelligence
-- **关联**: [[concept-01-ai-ml-dl-llm]]
+- **关联**: [[learning/AI工程师/concepts/01_AI全景定位.md|concept-01-ai-ml-dl-llm]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-06 — 微软CEO Satya Nadella最新访谈上线

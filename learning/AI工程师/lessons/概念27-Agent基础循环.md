@@ -1,3 +1,7 @@
+---
+aliases:
+  - "Agent基础循环"
+---
 # 概念 27 — AI Agent 基础循环
 
 **状态**: 初稿 | **可信度**: 🟡 缓存+课程 | **最后更新**: 2026-06-07
@@ -182,4 +186,4 @@ Function calling 是 Agent 的原子操作——Agent 通过多轮 function call
 - 研究缓存 concept-28-harness-engineering.md — Harness 最新实践
 
 ## 关联概念
-- [[Agent基础循环]]
+- [[learning/AI工程师/lessons/概念27-Agent基础循环.md|Agent基础循环]]

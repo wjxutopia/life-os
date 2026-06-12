@@ -1,3 +1,7 @@
+---
+aliases:
+  - "AI-Native组织"
+---
 # 概念 36 — AI-Native 工程组织与流程
 
 **状态**: 初稿 | **可信度**: 🟡 缓存+课程 | **最后更新**: 2026-06-07
@@ -137,4 +141,4 @@ Plan.md 的作用像"Agent 的 Scaffolding"——它限制 Agent 的行为空间
 - 研究缓存 concept-36-ai-native-org.md（13 条，2026-06-07）
 
 ## 关联概念
-- [[AI-Native组织]]
+- [[learning/AI工程师/lessons/概念36-AI-Native组织.md|AI-Native组织]]

@@ -1,3 +1,7 @@
+---
+aliases:
+  - "多模态与GUI-Agent"
+---
 # 概念 33 — 原生多模态 + GUI Agent
 
 **状态**: 初稿 | **可信度**: 🟡 缓存+课程 | **最后更新**: 2026-06-07
@@ -129,4 +133,4 @@ GUI Agent / Computer Use：API Agent（毫秒级执行但需要系统开放 API�
 - agentic-design-patterns 附录 B "AI Agentic Interactions"
 
 ## 关联概念
-- [[多模态与GUI-Agent]]
+- [[learning/AI工程师/lessons/概念33-多模态与GUI-Agent.md|多模态与GUI-Agent]]

@@ -1,3 +1,7 @@
+---
+aliases:
+  - "Embedding与向量检索"
+---
 # 概念 13 — Embedding 与向量检索：语义搜索的原理
 
 **状态**: 初稿 | **可信度**: 🟢 多源交叉 | **最后更新**: 2026-06-07
@@ -140,4 +144,4 @@ Embedding 模型做的事：输入一段文本（或图片/代码），输出一
 - 研究缓存 concept-13-embedding-retrieval.md — Embedding 与向量检索最新实践（6 条，2026-06-07）
 
 ## 关联概念
-- [[Embedding与向量检索]]
+- [[learning/AI工程师/lessons/概念13-Embedding与向量检索.md|Embedding与向量检索]]

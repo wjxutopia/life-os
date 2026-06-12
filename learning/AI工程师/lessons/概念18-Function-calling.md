@@ -1,3 +1,7 @@
+---
+aliases:
+  - "Function-calling"
+---
 # 概念 18 — Function Calling：让 AI 调用外部工具
 
 **状态**: 初稿 | **可信度**: 🟢 多源交叉 | **最后更新**: 2026-06-07
@@ -171,4 +175,4 @@ Apple 2026 年的研究（ACL 2026 接收）展示了 function calling 的一次
 - 研究缓存 concept-18-function-calling.md — Function calling 生态与工具集成（8 条，2026-06-07）
 
 ## 关联概念
-- [[Function calling]]
+- [[learning/AI工程师/concepts/18_Function calling.md|Function calling]]

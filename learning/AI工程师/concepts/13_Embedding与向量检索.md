@@ -9,8 +9,10 @@ created: 2026-06-07
 tags:
   - 提示工程
 connections:
-  - "[[Token与嵌入空间]]"
-  - "[[RAG]]"
+  - "[[learning/AI工程师/concepts/08_Token与嵌入空间.md|Token与嵌入空间]]"
+  - "[[learning/AI工程师/concepts/16_RAG.md|RAG]]"
+aliases:
+  - "Embedding与向量检索"
 ---
 
 # Embedding 与向量检索：语义搜索的原理
@@ -25,5 +27,5 @@ connections:
 [费曼检验中暴露的错误，记录于此]
 
 ## 关联
-- [[Token与嵌入空间]]
-- [[RAG]]
+- [[learning/AI工程师/concepts/08_Token与嵌入空间.md|Token与嵌入空间]]
+- [[learning/AI工程师/concepts/16_RAG.md|RAG]]

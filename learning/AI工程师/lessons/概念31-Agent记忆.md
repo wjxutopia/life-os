@@ -1,3 +1,7 @@
+---
+aliases:
+  - "Agent记忆"
+---
 # 概念 31 — Agent 记忆与上下文
 
 **状态**: 初稿 | **可信度**: 🟡 缓存+课程 | **最后更新**: 2026-06-07
@@ -160,4 +164,4 @@ Agent 正常跑 ReAct 循环。额外多了一类工具让它把数据在主上�
 - agentic-design-patterns Ch8 "Memory Management"
 
 ## 关联概念
-- [[Agent记忆]]
+- [[learning/AI工程师/lessons/概念31-Agent记忆.md|Agent记忆]]

@@ -10,9 +10,11 @@ tags:
   - 多模态
   - Agent工程
 connections:
-  - "[[图像生成]]"
-  - "[[视频生成]]"
-  - "[[Agent基础循环]]"
+  - "[[learning/AI工程师/concepts/25_图像生成.md|图像生成]]"
+  - "[[learning/AI工程师/concepts/26_视频生成.md|视频生成]]"
+  - "[[learning/AI工程师/concepts/27_Agent基础循环.md|Agent基础循环]]"
+aliases:
+  - "多模态与GUI-Agent"
 ---
 
 # 原生多模态 + GUI Agent
@@ -27,6 +29,6 @@ connections:
 [费曼检验中暴露的错误，记录于此]
 
 ## 关联
-- [[图像生成]]
-- [[视频生成]]
-- [[Agent基础循环]]
+- [[learning/AI工程师/concepts/25_图像生成.md|图像生成]]
+- [[learning/AI工程师/concepts/26_视频生成.md|视频生成]]
+- [[learning/AI工程师/concepts/27_Agent基础循环.md|Agent基础循环]]

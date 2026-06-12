@@ -1,6 +1,6 @@
 # 概念 33 — 原生多模态 + GUI Agent · 研究缓存
 
-**关联概念**: [[concept-25 图像生成]] [[concept-26 视频理解]] [[concept-27 Agent基础循环]]
+**关联概念**: [[learning/AI工程师/concepts/25_图像生成.md|concept-25 图像生成]] [[learning/AI工程师/concepts/26_视频生成.md|concept-26 视频理解]] [[learning/AI工程师/concepts/27_Agent基础循环.md|concept-27 Agent基础循环]]
 
 ---
 
@@ -35,7 +35,7 @@
 - **关键发现**: Anthropic 官方 CU 指南关键建议：解决点击偏移的根本原因、推荐分辨率策略、必须采用虚拟机隔离与人工确认门控。OpenAI 工程师为 Codex 构建 Windows 安全沙箱：通过专属安全标识符和写受限令牌实现操作系统层面的强制文件系统隔离。
 - **可信度**: 🟡 二手汇总，原始资料（Anthropic 指南 + OpenAI 工程博客）可交叉验证
 - **链接**: https://x.com/hongming731/status/2054701978924859865
-- **关联**: [[概念17 Agent安全]] [[概念28 Harness工程]]
+- **关联**: [[learning/AI工程师/concepts/17_Agent安全.md|概念17 Agent安全]] [[learning/AI工程师/concepts/28_Harness工程.md|概念28 Harness工程]]
 - **结论**: GUI Agent 的安全实践双视角——Anthropic 关注操作安全（点击偏移/分辨率/人工门控），OpenAI 关注系统隔离（OS 级沙箱）。两者互补，是 GUI Agent 从 demo 走向生产的必要安全基础。
 
 ### 2026-05-29 — Perplexity Computer 集成 Microsoft Office 套件
@@ -44,7 +44,7 @@
 - **关键发现**: Perplexity Computer 现已直接集成 Word、Excel、PowerPoint、Outlook。在应用侧边栏中直接使用 Computer 起草文档、建模、制作演示文稿和处理邮件。
 - **可信度**: 🟢 官方发布
 - **链接**: https://x.com/perplexity_ai/status/2060013442720010598
-- **关联**: [[概念29 编码智能体生态]]
+- **关联**: [[learning/AI工程师/concepts/29_AI编程Agent生态.md|概念29 编码智能体生态]]
 - **结论**: GUI Agent 从"操作网页"扩展到"操作桌面应用"的标志性集成。Office 套件是生产力场景的最大 GUI Agent 战场，Perplexity + Microsoft 的合作意味着这个市场正在形成。
 
 ### 2026-06-05 — Gemini macOS 双击 Command 附加活动窗口
@@ -53,7 +53,7 @@
 - **关键发现**: 使用适用于 macOS 的 Gemini 应用，获取针对屏幕内容的定制帮助；💻 只需同时按下两个 Command ⌘ 键，即可将当前活动窗口无缝附加到聊天中，无需手动截图或切换标签页
 - **可信度**: 🟠 + 社媒/X
 - **链接**: https://x.com/GeminiApp/status/2062652523945836770
-- **关联**: [[concept-15-context-engineering]]
+- **关联**: [[learning/AI工程师/concepts/15_Context工程.md|concept-15-context-engineering]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-06 — Gemini Live 支持实时创建编辑图像
@@ -62,7 +62,7 @@
 - **关键发现**: 你现可直接在 Gemini Live 中创建和编辑图像；无论是测试房间装饰、解决数学问题，还是制作可分享的梗图，所有操作都实时完成；只需打开 Gemini 应用，点击 Live 按钮，共享摄像头，告诉 Gemini 你想看到的
 - **可信度**: 🟠 + 社媒/X
 - **链接**: https://x.com/GeminiApp/status/2062936486509785385
-- **关联**: [[concept-25-image-video-gen]]
+- **关联**: [[learning/AI工程师/concepts/25_图像生成.md|concept-25-image-video-gen]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-06 — 智能体协作应如同事般对话和手势
@@ -71,7 +71,7 @@
 - **关键发现**: 与 AI 智能体协作应感觉像与同事协作一样；你应能“与它们交谈”——不仅通过文本聊天，还能一起对着屏幕做手势、实时对话等
 - **可信度**: 🟠 + 社媒/X
 - **链接**: https://x.com/mntruell/status/2062955210897801520
-- **关联**: [[concept-27-agent-loop]]
+- **关联**: [[learning/AI工程师/concepts/27_Agent基础循环.md|concept-27-agent-loop]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-06 — Google AI 本周产品更新：Nano Banana 2、Co-Scientist、dreamb...
@@ -80,5 +80,5 @@
 - **关键发现**: Google AI 本周发布多项更新：Nano Banana 2 及 Pro 正式 GA，可通过 Gemini Enterprise Agent Platform、Gemini API 和 Google AI Studio 获取；Co-Scientist 多智能体系统面向科研自动生成优化新假设；Google Labs 推出 dreambeans，根据用户 Google 应用数据每日生成个性化话题集；Gemma 4 12B 统一无编码器多模态模型可完全离线运行于笔记本
 - **可信度**: 🟡 + 官方社媒
 - **链接**: https://x.com/GoogleAI/status/2062942864288387430
-- **关联**: [[concept-26-video-understanding]] [[concept-30-multi-agent]] [[concept-31-agent-memory]]
+- **关联**: [[learning/AI工程师/concepts/26_视频生成.md|concept-26-video-understanding]] [[learning/AI工程师/concepts/30_多Agent协作.md|concept-30-multi-agent]] [[learning/AI工程师/concepts/31_Agent记忆.md|concept-31-agent-memory]]
 - **结论**: 教学中用于概念与行业实践连接

@@ -9,8 +9,10 @@ created: 2026-06-07
 tags:
   - Agent工程
 connections:
-  - "[[Harness工程]]"
-  - "[[多Agent协作]]"
+  - "[[learning/AI工程师/concepts/28_Harness工程.md|Harness工程]]"
+  - "[[learning/AI工程师/concepts/30_多Agent协作.md|多Agent协作]]"
+aliases:
+  - "AI编程Agent生态"
 ---
 
 # AI 编程 Agent 架构模式与生态
@@ -25,5 +27,5 @@ connections:
 [费曼检验中暴露的错误，记录于此]
 
 ## 关联
-- [[Harness工程]]
-- [[多Agent协作]]
+- [[learning/AI工程师/concepts/28_Harness工程.md|Harness工程]]
+- [[learning/AI工程师/concepts/30_多Agent协作.md|多Agent协作]]

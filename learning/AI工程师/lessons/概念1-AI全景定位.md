@@ -1,3 +1,7 @@
+---
+aliases:
+  - "AI全景定位"
+---
 # 概念 1 — AI→ML→DL→LLM：这几个词到底什么关系
 
 **状态**: 初稿 | **可信度**: 🟢 多源交叉 | **最后更新**: 2026-06-07
@@ -98,4 +102,4 @@ AI（人工智能）
 - 研究缓存 concept-01-ai-ml-dl-llm.md — AGI 概念边界、OpenAI 五项原则、斯坦福 AI vs 法学教授、Anthropic Claude 化学家（11 条，2026-06-07）
 
 ## 关联概念
-- [[AI全景定位]]
+- [[learning/AI工程师/lessons/概念1-AI全景定位.md|AI全景定位]]

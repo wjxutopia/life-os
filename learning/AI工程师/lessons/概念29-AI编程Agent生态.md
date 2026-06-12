@@ -1,3 +1,7 @@
+---
+aliases:
+  - "AI编程Agent生态"
+---
 # 概念 29 — AI 编程 Agent 架构与生态
 
 **状态**: 初稿 | **可信度**: 🟡 缓存+课程 | **最后更新**: 2026-06-07
@@ -130,4 +134,4 @@ Claude Agent SDK 是 Claude Code 的库形态——将 Agent loop、工具执行
 - agentic-design-patterns 附录 G "Coding Agents"
 
 ## 关联概念
-- [[AI编程Agent生态]]
+- [[learning/AI工程师/lessons/概念29-AI编程Agent生态.md|AI编程Agent生态]]

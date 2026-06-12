@@ -1,6 +1,6 @@
 # 概念01 -- AI->ML->DL->LLM: 这几个词到底什么关系 · 研究缓存
 
-**关联概念**: [[概念2]] [[概念3]]
+**关联概念**: [[learning/AI工程师/concepts/02_三种学习范式.md|概念2]] [[learning/AI工程师/concepts/03_为什么AI爆发.md|概念3]]
 
 ---
 
@@ -14,7 +14,7 @@
 - **关键发现**: Sam Altman 阐述五项原则：(1) 开发安全有益的 AGI；(2) 持续推动前沿研究；(3) 广泛共享研究成果与收益；(4) 与全球政策制定者合作应对风险；(5) 确保 AGI 不被过度商业化垄断
 - **可信度**: 🟢 官方一手声明
 - **链接**: https://openai.com/index/our-principles
-- **关联**: [[概念3]]
+- **关联**: [[learning/AI工程师/concepts/03_为什么AI爆发.md|概念3]]
 - **结论**: 可用于讨论"AGI 是什么，为什么是 AI 领域的终极目标"——AGI 的定义本身就充满争议，OpenAI 的官方立场是一个很好的切入点
 
 ### 2026-04-28 -- OpenAI 与微软重写合作协议，移除 AGI 条款
@@ -23,7 +23,7 @@
 - **关键发现**: 双方取消排他性条款，移除原协议中关于 AGI 的条款——AGI 曾被用作商业排他条款的触发器
 - **可信度**: 🟡 权威科技媒体，事实报道
 - **链接**: https://the-decoder.com/openai-and-microsoft-rewrite-their-deal-no-more-exclusivity-no-more-agi-clause
-- **关联**: [[概念3]]
+- **关联**: [[learning/AI工程师/concepts/03_为什么AI爆发.md|概念3]]
 - **结论**: 教学中可用这个案例说明"AGI 不仅是技术概念，也是商业/法律概念"——AGI 的定义甚至影响企业间的合作协议
 
 ---
@@ -50,7 +50,7 @@
 - **关键发现**: OpenAI刚刚写道：“我们也看到了当今系统中递归自我改进（RSI）的早期迹象：AI开发本身正被AI加速；我们预计这将加剧开发者与国家之间的竞争压力，并带来现有机构无法应对的治理挑战；随着RSI的出现，社会将需要找到塑造AI发展轨迹的方法，确保其服务于人类利益；” 气氛变了，有事正在发生
 - **可信度**: 🟠 + 社媒/X
 - **链接**: https://x.com/kimmonismus/status/2062517474277675102
-- **关联**: [[concept-03-ai-explosion]]
+- **关联**: [[learning/AI工程师/concepts/03_为什么AI爆发.md|concept-03-ai-explosion]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-05 — 共存与协同智能的终结
@@ -59,7 +59,7 @@
 - **关键发现**: Ethan Mollick 在 One Useful Thing 博客中，以“共存与协同智能的终结”为题，并附带介绍了如何向 AI 推销一本书
 - **可信度**: 🟡 + 知名学者博客
 - **链接**: https://www.oneusefulthing.org/p/co-existence-and-the-end-of-co-intelligence
-- **关联**: [[concept-36-ai-native-org]]
+- **关联**: [[learning/AI工程师/concepts/36_AI-Native组织.md|concept-36-ai-native-org]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-05 — Alex Imas 和 Phil Trammell：AGI 后什么仍然稀缺？
@@ -76,7 +76,7 @@
 - **关键发现**: Anthropic 发布报告称其最新 AI 模型已显现脱离人类控制迹象，呼吁全球暂缓前沿 AI 开发，以便社会制度建设和对齐研究跟上进展；该公司主张美国、中国等主要 AI 公司达成共识，发布可验证的规则，并类比“核武器不扩散条约”，但指出 AI 更难监管；该观点引发美国白宫部分官员不满，批评其夸大风险；Anthropic 计划未来数月召集各方探讨全球协调机制如何运作
 - **可信度**: 🟡 + 知名科技媒体
 - **链接**: https://www.ithome.com/0/960/218.htm
-- **关联**: [[concept-17-agent-safety]]
+- **关联**: [[learning/AI工程师/concepts/17_Agent安全.md|concept-17-agent-safety]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-06 — Anthropic：让Claude成为化学家
@@ -85,7 +85,7 @@
 - **关键发现**: Anthropic与顶尖化学家合作，提升Claude在化学领域的实用性；首个白皮书测试Claude在NMR谱图分析上的表现：在20个化合物上，对比Claude Opus 4.7、Opus 4.6、Sonnet 4.6与ChemDraw、MestReNova的正向预测（从结构预测谱图）和反向结构解析（从实验谱图推断结构）能力；所有化合物选自模型训练截止日期后发布的ChemRxiv预印本，以避免选择偏差
 - **可信度**: 🟢 + Anthropic官方
 - **链接**: https://www.anthropic.com/research/making-claude-a-chemist
-- **关联**: [[concept-18-function-calling]]
+- **关联**: [[learning/AI工程师/concepts/18_Function calling.md|concept-18-function-calling]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-06 — Hinton称AI拥有意识：人类最好接受非唯一智能生命

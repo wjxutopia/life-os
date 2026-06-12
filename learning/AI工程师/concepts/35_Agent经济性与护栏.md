@@ -9,7 +9,9 @@ created: 2026-06-07
 tags:
   - Agent工程
 connections:
-  - "[[Agent基础循环]]"
+  - "[[learning/AI工程师/concepts/27_Agent基础循环.md|Agent基础循环]]"
+aliases:
+  - "Agent经济性与护栏"
 ---
 
 # Agent 生产经济性与护栏
@@ -24,4 +26,4 @@ connections:
 [费曼检验中暴露的错误，记录于此]
 
 ## 关联
-- [[Agent基础循环]]
+- [[learning/AI工程师/concepts/27_Agent基础循环.md|Agent基础循环]]

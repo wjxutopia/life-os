@@ -1,3 +1,7 @@
+---
+aliases:
+  - "Agent安全"
+---
 # 概念 17 — 评估 AI 输出与 Agent 安全
 
 **状态**: 初稿 | **可信度**: 🟢 多源交叉 | **最后更新**: 2026-06-07
@@ -207,4 +211,4 @@ Agent 安全的战场正在快速成形。传统安全关注的是"攻击者入�
 - Cemri et al., "MASFT" (arXiv:2503.13657) — 14 failure modes
 
 ## 关联概念
-- [[Agent安全]]
+- [[learning/AI工程师/lessons/概念17-Agent安全.md|Agent安全]]

@@ -9,8 +9,10 @@ created: 2026-06-07
 tags:
   - Agent工程
 connections:
-  - "[[Function calling]]"
-  - "[[Harness工程]]"
+  - "[[learning/AI工程师/concepts/18_Function calling.md|Function calling]]"
+  - "[[learning/AI工程师/concepts/28_Harness工程.md|Harness工程]]"
+aliases:
+  - "Agent基础循环"
 ---
 
 # AI Agent 基础循环：Agent = Model + Scaffolding + Harness
@@ -25,5 +27,5 @@ connections:
 [费曼检验中暴露的错误，记录于此]
 
 ## 关联
-- [[Function calling]]
-- [[Harness工程]]
+- [[learning/AI工程师/concepts/18_Function calling.md|Function calling]]
+- [[learning/AI工程师/concepts/28_Harness工程.md|Harness工程]]

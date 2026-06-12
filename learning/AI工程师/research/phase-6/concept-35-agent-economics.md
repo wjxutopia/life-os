@@ -1,6 +1,6 @@
 # 概念 35 — Agent 生产经济性与护栏 · 研究缓存
 
-**关联概念**: [[concept-23 模型经济]] [[concept-28 Harness Engineering]] [[concept-17 Agent安全]]
+**关联概念**: [[learning/AI工程师/concepts/23_模型经济.md|concept-23 模型经济]] [[learning/AI工程师/concepts/28_Harness工程.md|concept-28 Harness Engineering]] [[learning/AI工程师/concepts/17_Agent安全.md|concept-17 Agent安全]]
 
 ---
 
@@ -51,7 +51,7 @@
 - **关键发现**: 开放权重模型产生 69.1% token 使用量，闭源仅 30.9%。开放模型市场竞争激烈，领导地位频繁更迭：DeepSeek 早期优势在 2025 末至 2026 初被 MiniMax 与 Kimi 取代，随后 MiMo、Qwen、腾讯 Hy3、阿里等交替领先。新模型发布吸引开发者测试，推动 token 使用量跃升至新平台期。竞争驱动的价格下降是 Agent 成本改善的重要底层力量
 - **可信度**: 🟡 数据仅反映 OpenRouter 单一平台，不代表全市场；但趋势方向可信
 - **链接**: https://www.tomtunguz.com/the-thriving-ecosystem-of-open-models
-- **关联**: [[concept-23 模型经济]]
+- **关联**: [[learning/AI工程师/concepts/23_模型经济.md|concept-23 模型经济]]
 - **结论**: 辅助案例——开放模型市场竞争是 Agent 经济性改善的底层驱动力之一。教学中注意标注"数据仅反映 OpenRouter 平台"，避免过度推广
 
 ### 2026-05-12 — Pareto Code：基于真实市场需求的模型帕累托最优选择
@@ -60,7 +60,7 @@
 - **关键发现**: 不同于仅靠基准测试分数选模型，Pareto Code 基于 OpenRouter 平台真实市场需求数据观察帕累托前沿——找"在给定价格下性能最好的模型"。DeepSeek V4 Pro 占据帕累托前沿首位，GPT 5.4 Mini 和 Gemini 3.1 Pro 紧随其后。该方法与 Auto Router 的 `cost_quality_tradeoff` 参数互补：Pareto Code 提供静态最优模型集合，Auto Router 做请求级动态路由
 - **可信度**: 🟢 官方发布，方法论透明
 - **链接**: https://openrouter.ai/openrouter/pareto-code
-- **关联**: [[concept-23 模型经济]]
+- **关联**: [[learning/AI工程师/concepts/23_模型经济.md|concept-23 模型经济]]
 - **结论**: 辅助案例——Pareto Code 是可教授的模型选择思维框架。教学中可与 Auto Router 的 cost_quality_tradeoff 参数对比讲解：静态最优 vs 动态路由的区别和适用场景
 
 ### 2026-05-07 — Anthropic 获 SpaceX 超 300MW 算力，Claude 速率限制翻倍
@@ -69,7 +69,7 @@
 - **关键发现**: Anthropic 与 SpaceX 达成合作，获得其 Colossus 1 数据中心超 300 兆瓦算力（逾 22 万块 NVIDIA GPU）。Claude Code Pro、Max 等多档计划的五小时速率限制立即翻倍，高峰时段限流取消；Claude Opus API 速率也大幅提升。公司同时公布与 Amazon、Google、Microsoft 的大规模算力协议，总投资额巨大
 - **可信度**: 🟢 官方发布
 - **链接**: https://www.anthropic.com/news/higher-limits-spacex
-- **关联**: [[concept-23 模型经济]] [[concept-29 AI编程Agent]]
+- **关联**: [[learning/AI工程师/concepts/23_模型经济.md|concept-23 模型经济]] [[learning/AI工程师/concepts/29_AI编程Agent生态.md|concept-29 AI编程Agent]]
 - **结论**: 核心论据——Agent 经济性有供给侧硬约束：算力不够时速率限制直接卡住 Agent 可用性。速率限制不是产品策略选择，是物理资源约束。教学中用来解释"为什么 Agent 体验时好时坏"
 
 ### 2026-04-30 — Claude Code 提示缓存优化：缓存即一切
@@ -78,7 +78,7 @@
 - **关键发现**: 提示缓存基于前缀匹配工作，高命中率可显著降低延迟与成本，还能支持更宽松的订阅速率限制。四条核心实践：(1) 静态系统提示和工具定义放在提示词前端以最大化共享前缀；(2) 通过消息而非修改提示词来传递更新信息，避免缓存失效；(3) 会话中不切换模型、不增删工具以维持缓存前缀稳定；(4) 工具过多时发送轻量存根或设计专用工具规避缓存膨胀
 - **可信度**: 🟢 官方一手工程实践
 - **链接**: https://claude.com/blog/lessons-from-building-claude-code-prompt-caching-is-everything
-- **关联**: [[concept-28 Harness Engineering]] [[concept-23 模型经济]]
+- **关联**: [[learning/AI工程师/concepts/28_Harness工程.md|concept-28 Harness Engineering]] [[learning/AI工程师/concepts/23_模型经济.md|concept-23 模型经济]]
 - **结论**: 核心论据——提示缓存是 Agent 成本控制的工程基石。缓存命中率直接决定 Agent 的经济可行性。教学中可与 IBM Agent Logic（减少调用次数）形成策略对比：缓存降单价 vs 减少调用量，两条路径互补
 
 ### 2026-04-24 — GPT-5.5 Token 成本降至前代 1/35，每兆瓦输出提升 50 倍
@@ -87,7 +87,7 @@
 - **关键发现**: GPT-5.5 完成相同任务所需 Token 消耗显著减少，成本降至前代的 1/35。每兆瓦 Token 输出量提升 50 倍——不仅是算法效率提升，也是能源效率的飞跃。Terminal-Bench 2.0 准确率达 82.7%。API 输入定价 $1/百万 tokens
 - **可信度**: 🟡 媒体报道，数字来源于 OpenAI 官方但经二手转述
 - **链接**: https://www.ithome.com/0/942/841.htm
-- **关联**: [[concept-23 模型经济]]
+- **关联**: [[learning/AI工程师/concepts/23_模型经济.md|concept-23 模型经济]]
 - **结论**: 核心论据——Agent 经济性的需求端趋势：模型本身的 token 效率在大幅提升（35x），意味着"能跑 Agent"的门槛在快速降低。教学中与 Uber/Salesforce 超支案例对照：单次调用成本在降，但 Agent 调用频次和使用量在爆增，总支出曲线未必下降
 
 ### 2026-06-04 — Meta 面向 WhatsApp Business 的 AI 智能体现已全球上线
@@ -96,7 +96,7 @@
 - **关键发现**: Meta 为 WhatsApp Business 打造的 AI 智能体面向全球商家开放，将按照模型 token 使用量向企业收费
 - **可信度**: 🟡 + 权威科技媒体
 - **链接**: https://techcrunch.com/2026/06/03/metas-ai-agent-for-whatsapp-business-is-now-available-globally
-- **关联**: [[concept-36-ai-native-org]]
+- **关联**: [[learning/AI工程师/concepts/36_AI-Native组织.md|concept-36-ai-native-org]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-04 — Grok模型登陆Cloudflare AI Gateway
@@ -105,7 +105,7 @@
 - **关键发现**: 在 @Cloudflare 的 AI Gateway 上尝试 Grok 模型！
 - **可信度**: 🟡 + 官方社媒
 - **链接**: https://x.com/xai/status/2062294202625696081
-- **关联**: [[concept-23-model-economics]]
+- **关联**: [[learning/AI工程师/concepts/23_模型经济.md|concept-23-model-economics]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-04 — 优步每月 1,500 美元的 AI 使用上限为 AI 工具定价提供参考
@@ -114,7 +114,7 @@
 - **关键发现**: 优步将 AI 工具每月使用上限定为 1500 美元，这一做法为行业 AI 工具定价提供了有价值的参考信号
 - **可信度**: 🟠 + 社区聚合
 - **链接**: https://simonwillison.net/2026/Jun/3/uber-caps-usage
-- **关联**: [[concept-36-ai-native-org]]
+- **关联**: [[learning/AI工程师/concepts/36_AI-Native组织.md|concept-36-ai-native-org]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-05 — Replit Agent 联手 Shopify 快速建店
@@ -123,7 +123,7 @@
 - **关键发现**: 我们与 Shopify 合作，让你从想法到上线商店只需几分钟 只需告诉 Replit Agent 你想卖什么；它会： - 构建自定义店铺页面 - 创建你的 Shopify 商店 - 帮你添加商品 在 Shopify 中认领店铺，设置支付，即可开业
 - **可信度**: 🟠 + 社媒/X
 - **链接**: https://x.com/Replit/status/2062594881625940379
-- **关联**: [[concept-29-coding-agent-ecosystem]]
+- **关联**: [[learning/AI工程师/concepts/29_AI编程Agent生态.md|concept-29-coding-agent-ecosystem]]
 - **结论**: 教学中用于概念与行业实践连接
 
 ### 2026-06-06 — 你的AI账单失控了。Cloudflare现在可以解决这个问题。
@@ -140,5 +140,5 @@
 - **关键发现**: 开发者用Qwen2.5-3B构建了五人森林生物多智能体经济体，每个智能体独立运行，通过vLLM部署在Modal，以Gradio为交互窗口；3B模型在100%调用中输出有效JSON，但经济判断能力弱；通过设计稀缺性（食物品种限制、易腐坏、冬季燃料危机）和优化提示词（禁止买入自产物品、给出示例）提升决策质量；15轮模拟中，蜜价从10跌至3、柴价从4涨至7、财富基尼系数从0.14扩至0.38
 - **可信度**: 🟢 + HuggingFace官方
 - **链接**: https://huggingface.co/blog/build-small-hackathon/thousand-token-wood-sim
-- **关联**: [[concept-30-multi-agent]]
+- **关联**: [[learning/AI工程师/concepts/30_多Agent协作.md|concept-30-multi-agent]]
 - **结论**: 教学中用于概念与行业实践连接

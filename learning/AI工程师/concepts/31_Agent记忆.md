@@ -9,7 +9,9 @@ created: 2026-06-07
 tags:
   - Agent工程
 connections:
-  - "[[多Agent协作]]"
+  - "[[learning/AI工程师/concepts/30_多Agent协作.md|多Agent协作]]"
+aliases:
+  - "Agent记忆"
 ---
 
 # Agent 记忆与上下文
@@ -24,4 +26,4 @@ connections:
 [费曼检验中暴露的错误，记录于此]
 
 ## 关联
-- [[多Agent协作]]
+- [[learning/AI工程师/concepts/30_多Agent协作.md|多Agent协作]]
