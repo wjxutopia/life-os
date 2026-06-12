@@ -1,5 +1,42 @@
 # Changelog
 
+## [v0.3.0] — 2026-06-13 · 物产丰收
+
+### 学习内容增长
+
+- phase0-python lessons 1.1~1.8（变量→import与模块）+ practice 配套练习
+- learning concepts/lessons 批量 frontmatter 更新（status/mastery/credibility 校准）
+
+### 知识资产入库
+
+- zhishiku raw/ 文章体系建立：10+ 信源文章（Loop Engineering/涌现/知识蒸馏/内容创作方法论/Native org/Founders Playbook）
+- zhishiku raw/books/ FDE 实战技术规格书（3 模型横纵分析）
+- zhishiku raw/assets/ PDF + Skill 源码（darwin/nuwa/founders-playbook）
+- zhishiku notes/ 笔记系统上线（闪念/文献/永久 + 系统说明）
+
+### 自动化工具体系完善
+
+- concept-review-bridge 幂等修复（review_date 用日报日期、last_review 匹配则 skip）
+- bridge 跨域消歧义（概念N 数字直匹配 + Boss 域兜底）
+- drop-roller.py 新工具（掷骰+zhishiku 标签匹配知识掉落）
+- calc-xp.py JSON 输出加 stat_block（Markdown 统计表，LLM 直接贴）
+- daily-prefill.py 复习行加 [领域] 前缀
+- obsidian-git 2.38.3 安装（自动提交关闭，手动模式）
+- .gitignore 排除 __pycache__ 和 *.pyc
+
+### 清理
+
+- 删除 review-schedule.md ×4 + INDEX.md（review_scheduler.py 替代落地）
+- 删除 zhishiku/templates/daily-template.md（已迁出至顶层 templates/）
+
+### 协议落地
+
+- `/act`：roadmap-advancer 预推进
+- `/review`：9→11 步，加 roadmap-advancer / concept-review-bridge --apply / concept-status-check / drop-roller
+- learning-skill.md：会话启动/复习/结束三步脚本化
+- learning/CLAUDE.md：review→mastered mastery -1 修为 +1
+
+---
 ## [v0.2.0] — 2026-06-13 · 脚本优先
 
 ### 全局原则
