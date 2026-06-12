@@ -21,7 +21,7 @@
 - `*/lessons/*.md` — 课件预制和修改
 - `*/roadmap.md` — 进度更新
 - `*/{领域} MOC.md` — MOC 维护
-- `主页.md` / `复习看板.md` — 视图维护
+- `主页.md` — 视图维护（领域总览 + 复习看板）
 - `CLAUDE.md` — 规则演化（需用户确认重大变更）
 - `learning-skill.md` / `teaching-reference.md` — 协议维护
 - `shared/` — 跨领域知识存入
@@ -37,12 +37,10 @@
 ├── CLAUDE.md                     # 本文件
 ├── learning-skill.md             # 核心学习协议（AI agent 指令）
 ├── teaching-reference.md         # 教学技法参考
-├── 主页.md                       # Dataview 仪表盘主页
-├── 复习看板.md                   # 间隔复习看板（Dataview）
+├── 主页.md                       # Dataview 仪表盘（领域总览 + 复习看板合并）
 ├── {领域}/                       # 网文创作 / 导演基础 / 分镜技法 / 两性社交
 │   ├── roadmap.md                #   学习路径（概念树 + 阶段描述 + 进度）
 │   ├── {领域} MOC.md             #   Map of Content（Dataview 按阶段分组 + 跨域关联）
-│   ├── review-schedule.md        #   （已弃用——Dataview 复习看板替代，保留作历史参考）
 │   ├── concepts/                 #   概念卡片——学习记录的主体
 │   │   └── {编号}_{概念名}.md
 │   ├── lessons/                  #   预制课件（AI 备课流程产出）
@@ -129,7 +127,7 @@ connections:
 new → (开始学习) → mastering → (费曼通过) → mastered
 mastered → (复习未过) → review
 mastered → (3周未复习) → review
-review → (复习通过) → mastered（mastery -1）
+review → (复习通过) → mastered（mastery +1）
 ```
 
 ## 复习调度
@@ -221,7 +219,7 @@ review → (复习通过) → mastered（mastery -1）
 # 跨域连接规则
 
 - `connections` 中的 `[[wikilink]]` 必须附带上下文——在概念文件正文或 frontmatter 的 connections 列表中，每个链接对应的概念和当前概念的关系应在 roadmap 或 body 中有说明
-- **wikilink 引用已存在概念文件时，必须使用该文件 frontmatter `title` 字段的确切名称**，不允许简写或同义词。如 [[场景与价值转换]] 不能写成 [[场景转换]]——Obsidian 会将其解析为两个不同页面
+- **wikilink 引用已存在概念文件时，必须使用该文件 frontmatter `title` 字段的确切名称**，不允许简写或同义词。如 [[learning/网文创作/concepts/01_场景与价值转换.md|场景与价值转换]] 不能写成 [[场景转换]]——Obsidian 会将其解析为两个不同页面
 - 代码块（\`\`\` 围栏内）禁止出现 `[[wikilink]]`，避免影响代码复制运行
 - 优先建立跨领域连接：网文 Show Don't Tell ↔ 导演视觉叙事、网文拆书方法 ↔ AI 逆向工程、两性社交沟通技法 ↔ 网文对白写作
 - MOC 文件中的跨领域关联段是 connections 的主要来源
@@ -240,10 +238,32 @@ review → (复习通过) → mastered（mastery -1）
 
 # Dataview 视图
 
-- `主页.md`——领域总览 + 已掌握列表 + 30 天活跃度。数据源：所有 `*/concepts/*.md` 的 frontmatter
-- `复习看板.md`——到期待复习 / 学习中 / 最近复习过。筛选逻辑见文件内 Dataview 查询
+- `主页.md`——领域总览 + 到期待复习 / 学习中 / 最近复习过。数据源：所有 `*/concepts/*.md` 的 frontmatter
 - `{领域} MOC.md`——按 phase 分组的概念表 + 跨领域关联 + lesson 列表
 - Dataview 查询中的 `FROM` 路径需随领域目录变化更新（目前覆盖 5 个领域）
+
+---
+
+# 自动化脚本
+
+以下确定性操作由脚本处理，不消耗 LLM token：
+
+| 脚本 | 用途 | 触发时机 |
+|------|------|---------|
+| `tools/review_scheduler.py` | 扫描全部概念，找到期/快到期的复习 | 每次 `/act` 启动时 |
+| `tools/metadata-validator.py` | 校验 concept frontmatter 合规性 | 创建/修改概念后；`/validate` 命令 |
+| `tools/concept-status-check.py` | 检查 status↔mastery 逻辑矛盾 | `/review` 前 |
+| `tools/moc-sync.py` | 检查 MOC 阶段表计数是否准确 | 新增/删除概念后 |
+| `tools/roadmap-advancer.py` | 检测昨日日记是否完成当前任务，自动推进 roadmap | `/act` 启动时 |
+
+**常用命令**：
+```bash
+python tools/review_scheduler.py --due-only              # 到期的
+python tools/metadata-validator.py --json                # 全量校验
+python tools/concept-status-check.py --json              # 状态检查
+python tools/moc-sync.py --json                          # MOC 计数
+python tools/roadmap-advancer.py --file journal/daily/日期.md --json  # 推进检测
+```
 
 ---
 

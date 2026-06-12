@@ -1,3 +1,7 @@
+---
+aliases:
+  - "Show Don't Tell与视角控制"
+---
 # Show Don't Tell与视角控制 — 课件
 
 **领域**：网文创作

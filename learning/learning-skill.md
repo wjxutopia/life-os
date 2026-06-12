@@ -120,22 +120,27 @@ connections:
 
 ## 会话启动流程
 
-1. 读 `主页.md` 或扫描 `*/concepts/` 下 frontmatter 获取领域总览
-2. 用户未指定领域→问"今天学哪个？"
-3. 确定领域→扫描该领域 `concepts/` 下所有文件的 `last_review` 和 `mastery` 字段，找到期复习项
-4. 读该领域 `roadmap.md`，确定当前进度
-5. 汇报："今天有 N 个概念该复习：[列表]。上次学到 [X]，接下来学 [Y]。建议：复习 M 分钟 + 新内容 P 分钟。"
-6. 用户确认→热身
-
-### 启动热身
-
-从已掌握概念中随机抽一个提问。答不上来→改为 🔄待复习。
+1. `python tools/roadmap-advancer.py --json` → 自动推进已完成任务，获取当前进度
+2. `python tools/review_scheduler.py --due-only --json` → 到期复习列表（脚本扫描 frontmatter，走 mastery 间隔表）
+3. 用户未指定领域→问"今天学哪个？"
+4. LLM 汇报："今天有 N 个概念该复习：[列表]。上次学到 [X]，接下来学 [Y]。"
+5. **如有到期复习项**→先复习（快速费曼确认）。复习完成后→发课件链接："课件 [[lessons/概念名]]，学完告诉我练习还是费曼。"
+6. **无复习项**→直接发课件链接
 
 ### 课件加载
 
-课件已预制时（`{领域}/lessons/{概念名}.md` 存在）→ 直接加载课件开讲。
+课件已预制时（`{领域}/lessons/{概念名}.md` 存在）→ 发 wikilink 链接，用户自学。**不讲解。**
 
-课件未预制时 → 告知用户"该概念尚未预制课件，是否现在预制？"如果用户选择预制 → 走课件预制流程（见下）。如果用户选择直接学 → 主 agent 备简版讲稿（精确定义 + 类比 + 故事锚点，不做审查）。
+课件未预制时 → 告知用户"该概念尚未预制课件，是否现在预制？"如果用户选择预制 → 走课件预制流程（见下）。如果用户选择直接学 → 主 agent 备简版讲稿存入 lessons/，发链接。
+
+> 用户自学课件后，说"练习"→进入模式三（练习）。说"费曼"→进入模式四（费曼）。
+
+### 复习流程
+
+到期复习项→AI 快速费曼确认（1-2 个追问）。
+
+复习通过→ `python tools/concept-review-bridge.py --file journal/... --passed "概念名"`（脚本自动更新 last_review、mastery+1）
+复习未过→ `python tools/concept-review-bridge.py --file journal/... --failed "概念名"`（脚本自动标记 status:review、mastery-1），重新学习
 
 ## 课件预制流程
 
@@ -170,16 +175,13 @@ connections:
 
 **目的**：学新概念前，焊接已有知识。
 
-**进入**：检索 `concepts/`：
-- 文件不存在→进入关联
-- 存在但 🔥掌握中→跳过，继续讲解
-- 存在且 ✅已掌握→告知。用户坚持→进入费曼
-
-**流程**：扫描已有概念→一句桥接→确认→转入讲解。
+**执行**：用户自学课件时，课件末尾"回连"段已做关联。AI 发课件链接时不额外做关联提示——课件内的 wikilink 和回连标签覆盖了这一步。
 
 ## 模式二：讲解（unpack）
 
-**目的**：理解概念，不是记住定义。
+**目的**：理解概念。**仅用于课件预制阶段——学习时不执行。** 用户自学课件文件，AI 不讲解。
+
+> 以下要素清单和标准序列为课件预制流程的规范，保留作备课参考。
 
 ### 默认要素清单
 
@@ -344,8 +346,9 @@ curl -sH "User-Agent: $UA" "https://aihot.virxact.com/api/public/items?mode=sele
 
 每次学习会话结束前，必须执行：
 
-1. 更新涉及的概念文件的 frontmatter：`status`、`mastery`、`last_review`（如有变化）
-2. 更新领域 `roadmap.md` 进度段：当前概念、下一个概念
-3. AI 工程师领域：更新 `AI工程师/.last_session` 为当前时间
+1. `python tools/concept-review-bridge.py --file journal/... --passed "概念A" --passed "概念B"` → LLM 根据会话结果显式标记通过/未过，脚本更新 mastery/last_review
+2. `python tools/roadmap-advancer.py --file journal/...` → 检测完成情况，推进 roadmap 进度段
+3. `python tools/concept-status-check.py --domain {领域} --json` → 状态一致性预检
+4. AI 工程师领域：更新 `AI工程师/.last_session` 为当前时间
 
-INDEX.md 和 review-schedule.md 不再需手工维护——Dataview 在 Obsidian 中根据 frontmatter 自动生成对应视图。Claude 只负责写准 frontmatter 字段。
+INDEX.md 和 review-schedule.md 已删除——主页.md Dataview 视图替代——Dataview 在 Obsidian 中根据 frontmatter 自动生成对应视图。Claude 只负责写准 frontmatter 字段。主页.md 从概念文件的 frontmatter 自动聚合全部视图。

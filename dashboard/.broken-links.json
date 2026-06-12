@@ -1,0 +1,48 @@
+{
+  "updated": "2026-06-12T15:13:46.625Z",
+  "total": 523,
+  "uniqueSources": 178,
+  "uniqueTargets": 226,
+  "byFolder": [
+    {
+      "folder": "learning/AI工程师",
+      "files": 113,
+      "total": 430
+    },
+    {
+      "folder": "learning/网文创作",
+      "files": 63,
+      "total": 101
+    },
+    {
+      "folder": "learning/两性社交",
+      "files": 27,
+      "total": 38
+    },
+    {
+      "folder": "learning/导演基础",
+      "files": 25,
+      "total": 34
+    },
+    {
+      "folder": "learning/分镜技法",
+      "files": 20,
+      "total": 28
+    },
+    {
+      "folder": "zhishiku/raw",
+      "files": 28,
+      "total": 15
+    },
+    {
+      "folder": "zhishiku/wiki",
+      "files": 86,
+      "total": 13
+    },
+    {
+      "folder": "zhishiku/home.md",
+      "files": 1,
+      "total": 3
+    }
+  ]
+}

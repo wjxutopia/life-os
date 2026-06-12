@@ -1,0 +1,241 @@
+
+=== learning/AI工程师/AI工程师 MOC.md (1 links) ===
+  BAD [[提示词输出格式]] -> MISSING
+
+=== learning/AI工程师/research/phase-4/concept-17-agent-safety.md (3 links) ===
+  BAD [[concept-18 Function calling]] -> MISSING
+  BAD [[concept-27 Agent基础循环]] -> MISSING
+  BAD [[concept-28 Harness Engineering]] -> MISSING
+
+=== learning/AI工程师/research/phase-4/concept-19-mcp-protocol.md (13 links) ===
+  BAD [[concept-27 Agent基础循环]] -> MISSING
+  BAD [[concept-30 多Agent协作]] -> MISSING
+  BAD [[concept-34 Agent Skills]] -> MISSING
+  BAD [[概念27 Agent基础循环]] -> MISSING
+  BAD [[概念30 多Agent协作]] -> MISSING
+  BAD [[概念23 模型经济学]] -> MISSING
+  BAD [[概念25 图像生成]] -> MISSING
+  BAD [[概念35 Agent经济学]] -> MISSING
+  BAD [[概念34 Agent Skills]] -> MISSING
+  BAD [[概念17 Agent安全]] -> MISSING
+  BAD [[概念28 Harness工程]] -> MISSING
+  BAD [[概念33 多模态+GUI Agent]] -> MISSING
+  BAD [[概念26 视频理解]] -> MISSING
+
+=== learning/AI工程师/research/phase-4/concept-20-training-pipeline.md (4 links) ===
+  BAD [[概念21 微调与对齐]] -> MISSING
+  BAD [[概念24 MoE]] -> MISSING
+  BAD [[概念23 模型经济]] -> MISSING
+  BAD [[概念25 图像视频生成]] -> MISSING
+
+=== learning/AI工程师/research/phase-5/concept-23-model-economics.md (7 links) ===
+  BAD [[concept-22 温度与幻觉]] -> MISSING
+  BAD [[concept-24 MoE]] -> MISSING
+  BAD [[concept-35 Agent经济性]] -> MISSING
+  BAD [[概念24 MoE]] -> MISSING
+  BAD [[概念20 训练流水线]] -> MISSING
+  BAD [[概念35 Agent经济性]] -> MISSING
+  BAD [[概念22 温度与幻觉]] -> MISSING
+
+=== learning/AI工程师/research/phase-5/concept-24-moe.md (3 links) ===
+  BAD [[概念20 训练流水线]] -> MISSING
+  BAD [[概念23 模型经济]] -> MISSING
+  BAD [[概念25 图像视频生成]] -> MISSING
+
+=== learning/AI工程师/research/phase-5/concept-25-image-video-gen.md (4 links) ===
+  BAD [[概念20 训练流水线]] -> MISSING
+  BAD [[概念24 MoE]] -> MISSING
+  BAD [[概念35 Agent经济性]] -> MISSING
+  BAD [[概念23 模型经济]] -> MISSING
+
+=== learning/AI工程师/research/phase-5/concept-32-reasoning-models.md (10 links) ===
+  BAD [[concept-27 Agent基础循环]] -> MISSING
+  BAD [[concept-30 多Agent协作]] -> MISSING
+  BAD [[concept-31 Agent记忆]] -> MISSING
+  BAD [[概念20 训练管线]] -> MISSING
+  BAD [[概念27 Agent基础循环]] -> MISSING
+  BAD [[概念33 多模态+GUI Agent]] -> MISSING
+  BAD [[概念17 Agent安全]] -> MISSING
+  BAD [[概念30 多Agent协作]] -> MISSING
+  BAD [[概念23 模型经济学]] -> MISSING
+  BAD [[概念29 编码智能体生态]] -> MISSING
+
+=== learning/AI工程师/research/phase-6/concept-28-harness-engineering.md (3 links) ===
+  BAD [[concept-27 Agent基础循环]] -> MISSING
+  BAD [[concept-29 AI编程Agent]] -> MISSING
+  BAD [[concept-36 AI-Native组织]] -> MISSING
+
+=== learning/AI工程师/research/phase-6/concept-29-coding-agent-ecosystem.md (3 links) ===
+  BAD [[concept-28 Harness Engineering]] -> MISSING
+  BAD [[concept-27 Agent基础循环]] -> MISSING
+  BAD [[concept-34 Agent Skills]] -> MISSING
+
+=== learning/AI工程师/research/phase-6/concept-30-multi-agent.md (10 links) ===
+  BAD [[concept-27 Agent基础循环]] -> MISSING
+  BAD [[concept-19 MCP协议]] -> MISSING
+  BAD [[concept-31 Agent记忆]] -> MISSING
+  BAD [[概念27 Agent基础循环]] -> MISSING
+  BAD [[概念32 推理模型]] -> MISSING
+  BAD [[概念35 Agent经济学]] -> MISSING
+  BAD [[概念31 Agent记忆]] -> MISSING
+  BAD [[概念28 Harness工程]] -> MISSING
+  BAD [[概念29 编码智能体生态]] -> MISSING
+  BAD [[概念33 多模态+GUI Agent]] -> MISSING
+
+=== learning/AI工程师/research/phase-6/concept-31-agent-memory.md (10 links) ===
+  BAD [[concept-13 Embedding]] -> MISSING
+  BAD [[concept-16 RAG]] -> MISSING
+  BAD [[concept-34 Agent Skills]] -> MISSING
+  BAD [[概念28 Harness工程]] -> MISSING
+  BAD [[概念35 Agent经济学]] -> MISSING
+  BAD [[概念34 Agent Skills]] -> MISSING
+  BAD [[概念16 RAG]] -> MISSING
+  BAD [[概念32 推理模型]] -> MISSING
+  BAD [[概念27 Agent基础循环]] -> MISSING
+  BAD [[概念17 Agent安全]] -> MISSING
+
+=== learning/AI工程师/research/phase-6/concept-33-multimodal-gui.md (6 links) ===
+  BAD [[concept-25 图像生成]] -> MISSING
+  BAD [[concept-26 视频理解]] -> MISSING
+  BAD [[concept-27 Agent基础循环]] -> MISSING
+  BAD [[概念17 Agent安全]] -> MISSING
+  BAD [[概念28 Harness工程]] -> MISSING
+  BAD [[概念29 编码智能体生态]] -> MISSING
+
+=== learning/AI工程师/research/phase-6/concept-34-agent-skills.md (5 links) ===
+  BAD [[concept-27 Agent基础循环]] -> MISSING
+  BAD [[concept-29 AI编程Agent]] -> MISSING
+  BAD [[concept-20 训练流水线/端云协同]] -> MISSING
+  BAD [[concept-28 Harness Engineering]] -> MISSING
+  BAD [[concept-35 Agent经济性]] -> MISSING
+
+=== learning/AI工程师/research/phase-6/concept-35-agent-economics.md (4 links) ===
+  BAD [[concept-23 模型经济]] -> MISSING
+  BAD [[concept-28 Harness Engineering]] -> MISSING
+  BAD [[concept-17 Agent安全]] -> MISSING
+  BAD [[concept-29 AI编程Agent]] -> MISSING
+
+=== learning/AI工程师/research/phase-6/concept-36-ai-native-org.md (3 links) ===
+  BAD [[concept-28 Harness Engineering]] -> MISSING
+  BAD [[concept-29 AI编程Agent]] -> MISSING
+  BAD [[concept-35 Agent经济性]] -> MISSING
+
+=== zhishiku/wiki/concepts/反向待办清单.md (1 links) ===
+  BAD [[wiki/concepts/2分钟法则]] -> MISSING
+
+=== zhishiku/wiki/concepts/自我耗损.md (1 links) ===
+  BAD [[wiki/concepts/24小时重启系统]] -> MISSING
+
+=== zhishiku/wiki/entities/Daniel Demmel.md (1 links) ===
+  BAD [[wiki/concepts/Feedback Loop Engineering]] -> MISSING
+
+=== zhishiku/wiki/log.md (4 links) ===
+  BAD [[wiki/concepts/AI编程四代范式演进]] -> MISSING
+  BAD [[wiki/concepts/Feedback Loop Engineering]] -> MISSING
+  BAD [[wiki/concepts/Tokenmaxxing]] -> MISSING
+  BAD [[Memex（1945）]] -> MISSING
+
+=== zhishiku/wiki/sources/Loop Engineering 横纵分析-Kimi.md (2 links) ===
+  BAD [[wiki/concepts/AI编程四代范式演进]] -> MISSING
+  BAD [[wiki/concepts/Tokenmaxxing]] -> MISSING
+
+
+=== SUMMARY: TRULY MISSING ===
+  learning/AI工程师/AI工程师 MOC.md -> [[提示词输出格式]]
+  learning/AI工程师/research/phase-4/concept-17-agent-safety.md -> [[concept-18 Function calling]]
+  learning/AI工程师/research/phase-4/concept-17-agent-safety.md -> [[concept-27 Agent基础循环]]
+  learning/AI工程师/research/phase-4/concept-17-agent-safety.md -> [[concept-28 Harness Engineering]]
+  learning/AI工程师/research/phase-4/concept-19-mcp-protocol.md -> [[concept-27 Agent基础循环]]
+  learning/AI工程师/research/phase-4/concept-19-mcp-protocol.md -> [[concept-30 多Agent协作]]
+  learning/AI工程师/research/phase-4/concept-19-mcp-protocol.md -> [[concept-34 Agent Skills]]
+  learning/AI工程师/research/phase-4/concept-19-mcp-protocol.md -> [[概念17 Agent安全]]
+  learning/AI工程师/research/phase-4/concept-19-mcp-protocol.md -> [[概念23 模型经济学]]
+  learning/AI工程师/research/phase-4/concept-19-mcp-protocol.md -> [[概念25 图像生成]]
+  learning/AI工程师/research/phase-4/concept-19-mcp-protocol.md -> [[概念26 视频理解]]
+  learning/AI工程师/research/phase-4/concept-19-mcp-protocol.md -> [[概念27 Agent基础循环]]
+  learning/AI工程师/research/phase-4/concept-19-mcp-protocol.md -> [[概念28 Harness工程]]
+  learning/AI工程师/research/phase-4/concept-19-mcp-protocol.md -> [[概念30 多Agent协作]]
+  learning/AI工程师/research/phase-4/concept-19-mcp-protocol.md -> [[概念33 多模态+GUI Agent]]
+  learning/AI工程师/research/phase-4/concept-19-mcp-protocol.md -> [[概念34 Agent Skills]]
+  learning/AI工程师/research/phase-4/concept-19-mcp-protocol.md -> [[概念35 Agent经济学]]
+  learning/AI工程师/research/phase-4/concept-20-training-pipeline.md -> [[概念21 微调与对齐]]
+  learning/AI工程师/research/phase-4/concept-20-training-pipeline.md -> [[概念23 模型经济]]
+  learning/AI工程师/research/phase-4/concept-20-training-pipeline.md -> [[概念24 MoE]]
+  learning/AI工程师/research/phase-4/concept-20-training-pipeline.md -> [[概念25 图像视频生成]]
+  learning/AI工程师/research/phase-5/concept-23-model-economics.md -> [[concept-22 温度与幻觉]]
+  learning/AI工程师/research/phase-5/concept-23-model-economics.md -> [[concept-24 MoE]]
+  learning/AI工程师/research/phase-5/concept-23-model-economics.md -> [[concept-35 Agent经济性]]
+  learning/AI工程师/research/phase-5/concept-23-model-economics.md -> [[概念20 训练流水线]]
+  learning/AI工程师/research/phase-5/concept-23-model-economics.md -> [[概念22 温度与幻觉]]
+  learning/AI工程师/research/phase-5/concept-23-model-economics.md -> [[概念24 MoE]]
+  learning/AI工程师/research/phase-5/concept-23-model-economics.md -> [[概念35 Agent经济性]]
+  learning/AI工程师/research/phase-5/concept-24-moe.md -> [[概念20 训练流水线]]
+  learning/AI工程师/research/phase-5/concept-24-moe.md -> [[概念23 模型经济]]
+  learning/AI工程师/research/phase-5/concept-24-moe.md -> [[概念25 图像视频生成]]
+  learning/AI工程师/research/phase-5/concept-25-image-video-gen.md -> [[概念20 训练流水线]]
+  learning/AI工程师/research/phase-5/concept-25-image-video-gen.md -> [[概念23 模型经济]]
+  learning/AI工程师/research/phase-5/concept-25-image-video-gen.md -> [[概念24 MoE]]
+  learning/AI工程师/research/phase-5/concept-25-image-video-gen.md -> [[概念35 Agent经济性]]
+  learning/AI工程师/research/phase-5/concept-32-reasoning-models.md -> [[concept-27 Agent基础循环]]
+  learning/AI工程师/research/phase-5/concept-32-reasoning-models.md -> [[concept-30 多Agent协作]]
+  learning/AI工程师/research/phase-5/concept-32-reasoning-models.md -> [[concept-31 Agent记忆]]
+  learning/AI工程师/research/phase-5/concept-32-reasoning-models.md -> [[概念17 Agent安全]]
+  learning/AI工程师/research/phase-5/concept-32-reasoning-models.md -> [[概念20 训练管线]]
+  learning/AI工程师/research/phase-5/concept-32-reasoning-models.md -> [[概念23 模型经济学]]
+  learning/AI工程师/research/phase-5/concept-32-reasoning-models.md -> [[概念27 Agent基础循环]]
+  learning/AI工程师/research/phase-5/concept-32-reasoning-models.md -> [[概念29 编码智能体生态]]
+  learning/AI工程师/research/phase-5/concept-32-reasoning-models.md -> [[概念30 多Agent协作]]
+  learning/AI工程师/research/phase-5/concept-32-reasoning-models.md -> [[概念33 多模态+GUI Agent]]
+  learning/AI工程师/research/phase-6/concept-28-harness-engineering.md -> [[concept-27 Agent基础循环]]
+  learning/AI工程师/research/phase-6/concept-28-harness-engineering.md -> [[concept-29 AI编程Agent]]
+  learning/AI工程师/research/phase-6/concept-28-harness-engineering.md -> [[concept-36 AI-Native组织]]
+  learning/AI工程师/research/phase-6/concept-29-coding-agent-ecosystem.md -> [[concept-27 Agent基础循环]]
+  learning/AI工程师/research/phase-6/concept-29-coding-agent-ecosystem.md -> [[concept-28 Harness Engineering]]
+  learning/AI工程师/research/phase-6/concept-29-coding-agent-ecosystem.md -> [[concept-34 Agent Skills]]
+  learning/AI工程师/research/phase-6/concept-30-multi-agent.md -> [[concept-19 MCP协议]]
+  learning/AI工程师/research/phase-6/concept-30-multi-agent.md -> [[concept-27 Agent基础循环]]
+  learning/AI工程师/research/phase-6/concept-30-multi-agent.md -> [[concept-31 Agent记忆]]
+  learning/AI工程师/research/phase-6/concept-30-multi-agent.md -> [[概念27 Agent基础循环]]
+  learning/AI工程师/research/phase-6/concept-30-multi-agent.md -> [[概念28 Harness工程]]
+  learning/AI工程师/research/phase-6/concept-30-multi-agent.md -> [[概念29 编码智能体生态]]
+  learning/AI工程师/research/phase-6/concept-30-multi-agent.md -> [[概念31 Agent记忆]]
+  learning/AI工程师/research/phase-6/concept-30-multi-agent.md -> [[概念32 推理模型]]
+  learning/AI工程师/research/phase-6/concept-30-multi-agent.md -> [[概念33 多模态+GUI Agent]]
+  learning/AI工程师/research/phase-6/concept-30-multi-agent.md -> [[概念35 Agent经济学]]
+  learning/AI工程师/research/phase-6/concept-31-agent-memory.md -> [[concept-13 Embedding]]
+  learning/AI工程师/research/phase-6/concept-31-agent-memory.md -> [[concept-16 RAG]]
+  learning/AI工程师/research/phase-6/concept-31-agent-memory.md -> [[concept-34 Agent Skills]]
+  learning/AI工程师/research/phase-6/concept-31-agent-memory.md -> [[概念16 RAG]]
+  learning/AI工程师/research/phase-6/concept-31-agent-memory.md -> [[概念17 Agent安全]]
+  learning/AI工程师/research/phase-6/concept-31-agent-memory.md -> [[概念27 Agent基础循环]]
+  learning/AI工程师/research/phase-6/concept-31-agent-memory.md -> [[概念28 Harness工程]]
+  learning/AI工程师/research/phase-6/concept-31-agent-memory.md -> [[概念32 推理模型]]
+  learning/AI工程师/research/phase-6/concept-31-agent-memory.md -> [[概念34 Agent Skills]]
+  learning/AI工程师/research/phase-6/concept-31-agent-memory.md -> [[概念35 Agent经济学]]
+  learning/AI工程师/research/phase-6/concept-33-multimodal-gui.md -> [[concept-25 图像生成]]
+  learning/AI工程师/research/phase-6/concept-33-multimodal-gui.md -> [[concept-26 视频理解]]
+  learning/AI工程师/research/phase-6/concept-33-multimodal-gui.md -> [[concept-27 Agent基础循环]]
+  learning/AI工程师/research/phase-6/concept-33-multimodal-gui.md -> [[概念17 Agent安全]]
+  learning/AI工程师/research/phase-6/concept-33-multimodal-gui.md -> [[概念28 Harness工程]]
+  learning/AI工程师/research/phase-6/concept-33-multimodal-gui.md -> [[概念29 编码智能体生态]]
+  learning/AI工程师/research/phase-6/concept-34-agent-skills.md -> [[concept-20 训练流水线/端云协同]]
+  learning/AI工程师/research/phase-6/concept-34-agent-skills.md -> [[concept-27 Agent基础循环]]
+  learning/AI工程师/research/phase-6/concept-34-agent-skills.md -> [[concept-28 Harness Engineering]]
+  learning/AI工程师/research/phase-6/concept-34-agent-skills.md -> [[concept-29 AI编程Agent]]
+  learning/AI工程师/research/phase-6/concept-34-agent-skills.md -> [[concept-35 Agent经济性]]
+  learning/AI工程师/research/phase-6/concept-35-agent-economics.md -> [[concept-17 Agent安全]]
+  learning/AI工程师/research/phase-6/concept-35-agent-economics.md -> [[concept-23 模型经济]]
+  learning/AI工程师/research/phase-6/concept-35-agent-economics.md -> [[concept-28 Harness Engineering]]
+  learning/AI工程师/research/phase-6/concept-35-agent-economics.md -> [[concept-29 AI编程Agent]]
+  learning/AI工程师/research/phase-6/concept-36-ai-native-org.md -> [[concept-28 Harness Engineering]]
+  learning/AI工程师/research/phase-6/concept-36-ai-native-org.md -> [[concept-29 AI编程Agent]]
+  learning/AI工程师/research/phase-6/concept-36-ai-native-org.md -> [[concept-35 Agent经济性]]
+  zhishiku/wiki/concepts/反向待办清单.md -> [[wiki/concepts/2分钟法则]]
+  zhishiku/wiki/concepts/自我耗损.md -> [[wiki/concepts/24小时重启系统]]
+  zhishiku/wiki/entities/Daniel Demmel.md -> [[wiki/concepts/Feedback Loop Engineering]]
+  zhishiku/wiki/log.md -> [[Memex（1945）]]
+  zhishiku/wiki/log.md -> [[wiki/concepts/AI编程四代范式演进]]
+  zhishiku/wiki/log.md -> [[wiki/concepts/Feedback Loop Engineering]]
+  zhishiku/wiki/log.md -> [[wiki/concepts/Tokenmaxxing]]
+  zhishiku/wiki/sources/Loop Engineering 横纵分析-Kimi.md -> [[wiki/concepts/AI编程四代范式演进]]
+  zhishiku/wiki/sources/Loop Engineering 横纵分析-Kimi.md -> [[wiki/concepts/Tokenmaxxing]]

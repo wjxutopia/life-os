@@ -1,6 +1,6 @@
 {
   "collapse-filter": true,
-  "search": "",
+  "search": "-path:dashboard -path:journal -path:templates -path:zhishiku/raw -path:zhishiku/templates -path:zhishiku/home.md -path:zhishiku/wiki/index.md -path:zhishiku/wiki/log.md -path:CLAUDE.md -path:CHANGELOG.md -path:learning/主页.md -path:roadmap -path:备课 -path:全栈学习方案 -path:teaching-reference -path:learning-skill -path:subagents -path:shared -path:INDEX",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -17,6 +17,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.2588386562181623,
+  "scale": 0.8854989543150386,
   "close": true
 }

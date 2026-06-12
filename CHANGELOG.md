@@ -1,5 +1,83 @@
 # Changelog
 
+## [v0.2.0] — 2026-06-13 · 脚本优先
+
+### 全局原则
+
+- 全局 CLAUDE.md 新增「脚本优先」：能用脚本就别用语义判断。确定性计算（日期、计数、查表、文件 I/O）→ Python 脚本；理解/判断/生成 → LLM
+
+### zhishiku 结构清理
+
+- 删除 `zhishiku/journal/`（日记已迁出至顶层 Life OS）
+- 删除 `zhishiku/templates/`（模板已迁出至顶层 `templates/`）
+- `zhishiku/projects/` 迁出至顶层 `E:\life-os\projects\`
+- 新建 `zhishiku/notes/笔记系统说明.md` + 三种笔记模板（闪念/文献/永久）
+- zhishiku/CLAUDE.md 精简：移除 journal/templates/projects/notes 定义，只保留 wiki 区域规则
+
+### 知识图谱
+
+- `graph.json` 排除 51 个非知识文件（dashboard、journal、templates、CLAUDE、CHANGELOG、raw、roadmap、备课等）
+- 图谱只保留 zhishiku/wiki + learning/*/concepts/lessons/research/MOC，约 280 个纯知识节点
+
+### 断链清零
+
+- `dashboard/断链面板.md`：dataviewjs 读取 Obsidian `metadataCache.unresolvedLinks`，但发现对 `.md` 后缀路径误报
+- 最终改用文件系统扫描：`tools/vault-scan.py --scanner broken-links`
+- 全库 641→0 断链：zhishiku 去掉不存在的 wikilink 保留文字；learning research `概念N`/`concept-N` 格式统一映射到 `concepts/NN_名称.md`；网文创作 concepts 加 aliases 修复短名互链
+
+### 自动化工具体系（17 个文件）
+
+**共享模块**（`tools/shared/`）：
+- `vault_utils.py`：parse_frontmatter, find_md_files, extract_wikilinks, build_file_index, resolve_link
+- `formulas.py`：combo_multiplier, calc_level, review_interval, roll_dice, calc_daily_xp, detect_boss_phase_changes
+
+**流程层**：
+- `daily-prefill.py`：读取系统状态+复习调度→生成预填日报，MIT 从 roadmap 自动推导
+- `calc-xp.py`：解析日报 checkbox→计算 XP/Combo，支持 --update 写回 frontmatter
+- `state-writer.py`：正则替换原子更新系统状态（XP/Combo/Boss/成就），保留原始 YAML 格式
+- `roadmap-advancer.py`：检测日报完成→自动推进 roadmap current_task，支持 Python 和 AI 两种 roadmap 格式
+- `concept-update.py`：正则更新 concept mastery/last_review/status
+- `concept-review-bridge.py`：日报勾了复习→自动更新对应 concept 的 mastery，支持 --auto 提取 + --passed/--failed
+
+**结构层**：
+- `vault-scan.py`：11 个扫描器（broken-links, stale, orphan, sourceless, confidence-inflation, empty-notes, duplicate-files, large-files, frontmatter, orphan-attachments + compound "lint"）
+- `index-sync.py`：index.md ↔ 实际文件双向差集
+- `glossary-drift.py`：glossary 引用断链 + 概念未注册
+- `ingest-dedup.py`：raw 源是否已摄入检测
+
+**校验层**：
+- `metadata-validator.py`：132 concept frontmatter 合规性（必填字段、值域、标签 taxonomy）
+- `concept-status-check.py`：status↔mastery 逻辑矛盾检测
+- `moc-sync.py`：MOC 阶段表概念计数是否与实际一致
+
+**辅助**：
+- `review_scheduler.py`：扫描 132 概念，按 mastery 间隔表计算到期日
+- `fix-links.py` / `fix-research-links.py` / `add-aliases.py`：一次性修复脚本
+
+### Lint 流程重构
+
+- zhishiku `lint-guide.md` 检查维度拆分为自动化（脚本预筛）+ 语义（LLM），新增 glossary-drift 和 index-sync
+- Lint 启动预检：`vault-scan --scanner lint` + `glossary-drift` + `index-sync`
+- zhishiku `ingest-guide.md` 第 0 步加入 `ingest-dedup.py` 去重
+
+### 协议脚本化
+
+- `/act`：7 步 LLM → 4 步（2 脚本+2 LLM），token 省约 70%
+- `/review`：7 步 LLM → 7 步（5 脚本+2 LLM），token 省约 80%
+- learning/CLAUDE.md 新增「自动化脚本」section，5 个工具各有用法和触发时机
+
+### Bug 修复
+
+- `index-sync` Python `Path.stem` 对 `Human 3.0 四象限发展模型` 错误切分（`.0` 被当扩展名）→ 改用文件名手动去 `.md`
+- 8 个脚本 Windows GBK 编码炸 → 批量加 `io.TextIOWrapper(utf-8)`
+- state-writer 不幂等 → `--journal-date` + `last_journal_processed` 字段去重
+- roadmap-advancer 不幂等 → 同 journal 跑两次只推进一次
+- prefill 数据漏传 → `--json` 和 `--create` 共享一次 scan_concepts()
+- PyYAML dump 格式漂移 → state-writer 改用正则替换，不动原文缩进
+- 安装 PyYAML 支持嵌套 YAML 解析（boss 结构含嵌套 dict）
+
+---
+
 ## [v0.1.0] — 2026-06-09 · D-Day + 1
 
 ### 系统架构

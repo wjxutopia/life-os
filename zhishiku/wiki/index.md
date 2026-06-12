@@ -21,6 +21,24 @@
 - [[wiki/concepts/反愿景|反愿景]] — 用不想要的生活做负面燃料，打破旧身份的心理一致性捍卫
 - [[wiki/concepts/控制论与目标导向系统|控制论与目标导向系统]] — 智能系统=目标→行动→感知→对比→迭代
 - [[wiki/concepts/ALO 人生管理系统设计哲学|ALO 人生管理系统设计哲学]] — 六条原则：CPU不是硬盘、三页即全部、过程轻结果重等
+- [[wiki/concepts/脚本-Skill-Agent三层金字塔|脚本-Skill-Agent三层金字塔]] — 工具使用优先级：固定逻辑用脚本，需泛化但无需决策用 Skill，需动态规划用 Agent
+- [[wiki/concepts/AI-Native Startup 四阶段框架|AI-Native Startup 四阶段框架]] — 创业四阶段：Idea（验证问题）→ MVP（验证方案）→ Launch（建立公司）→ Scale（建立护城河）
+- [[wiki/concepts/Claude产品矩阵|Claude产品矩阵]] — Anthropic 三种 Claude 界面（Chat/Cowork/Code）的选择标准和使用场景
+- [[wiki/concepts/AI-Native Startup 失败模式|AI-Native Startup 失败模式]] — AI 时代创业在四个阶段特有的失败模式：确认偏误放大、虚假PMF、AI技术债等
+- [[wiki/concepts/Loop Engineering|Loop Engineering]] — 以 GLM 为主源、三源合并综合概念页：AI 编程第四级范式，人设计自运行循环系统而非手动提示 Agent
+- [[wiki/concepts/Harness Engineering|Harness Engineering]] — Agent = Model + Harness，AI Agent 运行时工程，Loop Engineering 的直接前驱
+- [[wiki/concepts/Ralph Loop|Ralph Loop]] — Huntley 的 5 行 Bash 无限循环，Loop Engineering 的实践原型和概念引爆点
+- [[wiki/concepts/认知投降|认知投降]] — AI 输出变成你的输出而你已无从检查，吸收 Tokenmaxxing + 三源合并
+- [[wiki/concepts/Darwin Skill 自主优化器|Darwin Skill 自主优化器]] — 受 Karpathy autoresearch 启发的自主 Skill 优化系统，9 维 rubric + git 棘轮 + 人在回路
+- [[wiki/concepts/Skill 9 维评估 Rubric|Skill 9 维评估 Rubric]] — 基于微软 SkillLens 论文实证的 Skill 质量评估框架，6 结构维度 + 效果维度 + meta-skill 维度
+- [[wiki/concepts/Nuwa Skill 人物蒸馏系统|Nuwa Skill 人物蒸馏系统]] — 六阶段人物 Skill 蒸馏系统：6 路并行采集 → 三重验证提炼 → 认知操作系统
+- [[wiki/concepts/三重验证提炼法|三重验证提炼法]] — 从大量候选观点中筛选真正心智模型的方法：跨域复现 + 生成力 + 排他性
+- [[wiki/concepts/知识蒸馏|知识蒸馏]] — "行为模仿"范式：将复杂系统行为模式迁移到更轻量载体，2006-2026 五阶段演化，从神经网络权重到 SKILL.md
+- [[wiki/concepts/暗知识|暗知识]] — Hinton 的核心洞察：教师模型错误类别间的相对概率蕴含数据结构信息，温度 T 是暴露暗知识的机制
+- [[wiki/concepts/AI-Native 工程组织|AI-Native 工程组织]] — agentic coding 成为默认后工程团队的四个流程重写：JIT 规划、问 AI 先、信任验证、角色模糊
+- [[wiki/concepts/内容创作三步法|内容创作三步法]] — 底层是讲故事，三步是获取信息(跨领域)→找角度(陌生化)→创作(节奏+价值观)，附公众号四指标
+- [[wiki/concepts/涌现|涌现]] — 系统规模过临界点后突然出现无法从局部推导的新能力，150 年跨学科史 + AI 大模型涌现争议
+- [[wiki/concepts/More Is Different|More Is Different]] — Anderson 1972 年四页文章：知道底层规则不等于能推导上层现象，规模本身创造新性质
 
 ## entities
 - [[wiki/entities/Andrej Karpathy|Andrej Karpathy]] — OpenAI 联合创始人，LLM Wiki 提出者
@@ -29,6 +47,20 @@
 - [[wiki/entities/枸杞加水|枸杞加水]] — B 站 Obsidian 教程博主（Zettelkasten + 日记系统）
 - [[wiki/entities/毅先生Yeethinks|毅先生Yeethinks]] — B 站行为设计/认知科学博主，24小时系统+拖延症神经科学
 - [[wiki/entities/Dan Koe|Dan Koe]] — 美国创作者/作家，Human 3.0 框架提出者
+- [[wiki/entities/数字生命卡兹克|数字生命卡兹克]] — 微信公众号 AI 领域作者，脚本-Skill-Agent 三层金字塔提出者
+- [[wiki/entities/Addy Osmani|Addy Osmani]] — Google Chrome 工程经理，Loop Engineering 命名者和系统化者
+- [[wiki/entities/Boris Cherny|Boris Cherny]] — Anthropic Claude Code 创建者，Loop Engineering 实践先驱（259PR/30天）
+- [[wiki/entities/Peter Steinberger|Peter Steinberger]] — OpenClaw 创造者/OpenAI 工程师，5-10 个并行 Agent 日常实践者
+- [[wiki/entities/Geoffrey Huntley|Geoffrey Huntley]] — Ralph Wiggum Loop 创造者，evolutionary software 探索者
+- [[wiki/entities/Daniel Demmel|Daniel Demmel]] — Feedback Loop Engineering 提出者，21 年软件工程经验
+- [[wiki/entities/Anthropic Claude Code|Anthropic Claude Code]] — 第一个把 Loop 作为核心交互模式的编程 Agent
+- [[wiki/entities/OpenAI Codex|OpenAI Codex]] — 沙箱环境中 AI 生成超 100 万行代码的云端编程 Agent
+- [[wiki/entities/MCP 协议|MCP 协议]] — Anthropic 的 Model Context Protocol，AI Agent 统一连接外部工具的开放标准
+- [[wiki/entities/花叔|花叔（Alchain）]] — Agent Skill 生态开发者，Darwin Skill + Huashu 系列 Skill 作者
+- [[wiki/entities/Geoffrey Hinton|Geoffrey Hinton]] — 深度学习教父，2018 图灵奖 + 2024 诺贝尔物理学奖得主，暗知识概念提出者
+- [[wiki/entities/Jason Wei|Jason Wei]] — Google Research 研究员，涌现能力概念系统化命名者，137+ 涌现能力统计
+- [[wiki/entities/Rylan Schaeffer|Rylan Schaeffer]] — Stanford 研究员，涌现海市蜃楼论文第一作者，NeurIPS 2023 杰出论文奖
+- [[wiki/entities/Philip Anderson|Philip Anderson]] — 普林斯顿物理学家，1977 诺贝尔奖得主，《More Is Different》作者
 
 ## sources
 - [[wiki/sources/Karpathy LLM Wiki 框架|Karpathy LLM Wiki 框架]] — LLM Wiki 方法论原文 | Gist 文章
@@ -41,7 +73,20 @@
 - [[wiki/sources/拖延症的神经科学解法|拖延症的神经科学解法]] — 从神经科学拆解拖延的四套方案 | Bilibili 视频
 - [[wiki/sources/Human 3.0 四象限发展模型|Human 3.0 四象限发展模型]] — Dan Koe 的四象限×三水平×原型元类型框架 | Bilibili 视频
 - [[wiki/sources/一天重塑人生协议|一天重塑人生协议]] — Dan Koe 七观点+一整天沉浸式协议 | 中英译文
+- [[wiki/sources/脚本-Skill-Agent三层金字塔|脚本-Skill-Agent三层金字塔]] — 数字生命卡兹克提的 AI 工具使用优先级框架 | 微信公众号文章
+- [[wiki/sources/The Founders Playbook|The Founders Playbook]] — Anthropic 官方 36 页 AI-native 创业手册 | 文章+PDF
+- [[wiki/sources/Loop Engineering 横纵分析-GLM|Loop Engineering 横纵分析-GLM]] — GLM AI 的横纵分析报告，纵向历史最系统 | AI 分析报告
+- [[wiki/sources/Loop Engineering 横纵分析-DeepSeek|Loop Engineering 横纵分析-DeepSeek]] — DeepSeek AI 的横纵分析报告 | AI 分析报告
+- [[wiki/sources/Loop Engineering 横纵分析-Kimi|Loop Engineering 横纵分析-Kimi]] — Kimi AI 的横纵分析报告 | AI 分析报告
+- [[wiki/sources/横纵分析法 hv-analysis Skill|横纵分析法 hv-analysis Skill]] — Khazix 的五阶段横纵分析法研究 Skill，附带 JSON Schema 和 PDF 生成脚本 | GitHub Repo
+- [[wiki/sources/Darwin Skill|Darwin Skill]] — 花叔的自主 Skill 优化器 v2.0，9 维 rubric + git 棘轮 + 人在回路 | GitHub Repo
+- [[wiki/sources/Nuwa Skill|Nuwa Skill]] — 花叔的六阶段人物 Skill 蒸馏系统，6 路 Agent 采集 + 三重验证提炼，已蒸馏 13+1 人物 | GitHub Repo
+- [[wiki/sources/知识蒸馏 横纵分析报告|知识蒸馏 横纵分析报告]] — 20 年知识蒸馏完整史，64 个信源，Hinton 被拒稿 + DeepSeek-R1 + 人物蒸馏生态 | AI 分析报告
+- [[wiki/sources/运营 AI-Native 工程团队|运营 AI-Native 工程团队]] — Anthropic Claude Code 团队一线实践报告：四个流程被重写 + 三条原则 + 三个指标 | Anthropic 博客
+- [[wiki/sources/内容创作三步法|内容创作三步法]] — 数字生命卡兹克三年从零到近百万粉的内容方法论内部分享 | 微信公众号
+- [[wiki/sources/涌现 横纵分析报告|涌现 横纵分析报告]] — DeepSeek 150 年涌现概念史 + 四大 AI 涌现场景 + 三大派别对抗 | AI 分析报告
 
 ## analyses
 - [[wiki/analyses/Zettelkasten 与 LLM Wiki 的互补关系|Zettelkasten 与 LLM Wiki 的互补关系]] — 手写思考 vs AI 编译的分工与联动
 - [[wiki/analyses/三套独立框架的跨源收敛分析|三套独立框架的跨源收敛分析]] — 毅先生Yeethinks、Dan Koe、ALO 在五个核心命题上的独立收敛
+- [[wiki/analyses/AI技术债与知识管理|AI技术债与知识管理]] — Playbook 中 AI 技术债的复合型特征在知识管理系统的类比与 Life OS 缺口分析
