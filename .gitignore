@@ -5,3 +5,7 @@ learning/.git/
 .obsidian/workspace-mobile.json
 .obsidian/hotkeys.json
 .claudian/
+
+# Python
+__pycache__/
+*.pyc
